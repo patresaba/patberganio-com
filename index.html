@@ -884,7 +884,8 @@ a.mw:hover{transform:rotate(0) translateY(-4px)}
 .mn-dim[hidden]{display:none}
 @media (min-width:861px){.mn-dim{display:none!important}}
 
-.gen{position:relative;width:min(100%,470px);aspect-ratio:47/30;background:var(--card) radial-gradient(circle,#d8d4cd 1px,transparent 1.2px) 0 0/14px 14px;border-radius:14px;box-shadow:0 22px 44px -28px rgb(20 30 70 / .55);display:grid;grid-template-columns:31% 15% 1fr;align-items:center;padding:5.5% 5%;box-sizing:border-box}
+.ill{position:relative;width:min(100%,470px);aspect-ratio:47/30;background:var(--card) radial-gradient(circle,#d8d4cd 1px,transparent 1.2px) 0 0/14px 14px;border-radius:14px;box-shadow:0 22px 44px -28px rgb(20 30 70 / .55);padding:5.5% 5%;box-sizing:border-box}
+.gen{display:grid;grid-template-columns:31% 15% 1fr;align-items:center}
 .gen .gh{position:relative;aspect-ratio:3/4.3;background:#fff;border:1.5px solid #1a1918;border-radius:7px;padding:9% 8%;display:flex;flex-direction:column;gap:6%;box-shadow:0 10px 22px -16px rgb(0 0 0 / .5)}
 .gen .gh b{display:block;height:6%;background:#2f1a7a;border-radius:2px}
 .gen .gh .hr{height:30%;background:linear-gradient(120deg,#2f1a7a 55%,#8b74e0);border-radius:3px;position:relative}
@@ -910,7 +911,111 @@ a.mw:hover{transform:rotate(0) translateY(-4px)}
 @keyframes genIn{0%{opacity:.12;transform:translateY(6px) scale(.94)}10%,82%{opacity:1;transform:none}96%,100%{opacity:.12;transform:translateY(6px) scale(.94)}}
 @keyframes genP{50%{box-shadow:0 0 0 10px color-mix(in srgb,#8b74e0 10%,transparent)}}
 @media (prefers-reduced-motion:reduce){.gen .gpg,.gen .gl span{animation:none}}
-@media (max-width:700px){.gen{width:100%}.gen .gq{gap:6px}}
+@media (max-width:700px){.ill{width:100%}.gen .gq{gap:6px}}
+
+@property --k{syntax:'<number>';inherits:false;initial-value:1}
+.ill .an{animation-duration:6s;animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.3,.7,.3,1)}
+.ill .pi{opacity:calc(.12 + .88*var(--k));transform:translateY(calc((1 - var(--k))*6px)) scale(calc(.94 + .06*var(--k)))}
+.ill .gx{transform-origin:0 50%;transform:scaleX(var(--k))}
+.ill .gy{transform-origin:50% 100%;transform:scaleY(calc(.08 + .92*var(--k)))}
+.ill .fl{background:color-mix(in srgb,var(--pop-d) calc(var(--k)*100%),#fff)}
+@media (prefers-reduced-motion:reduce){.ill .an{animation:none}}
+/* clientcare */
+.icc .ic-w{height:100%;background:#fff;border:1px solid #e3ded5;border-radius:9px;display:grid;grid-template-columns:12% 1fr;overflow:hidden;box-shadow:0 12px 24px -18px rgb(0 0 0 / .45)}
+.icc .ic-sd{background:var(--pop-d);display:flex;flex-direction:column;align-items:center;gap:9%;padding:30% 0}
+.icc .ic-sd i{width:42%;aspect-ratio:1;border-radius:3px;background:rgb(255 255 255 / .3)}.icc .ic-sd i:first-child{background:#fff}
+.icc .ic-m{padding:5% 6%;display:flex;flex-direction:column;gap:9%;min-height:0}
+.icc .ic-pt{display:flex;align-items:center;gap:4%}
+.icc .ic-av{width:12%;aspect-ratio:1;border-radius:50%;background:var(--pop-t);border:2px solid #fff;box-shadow:0 0 0 1.5px var(--pop-d)}
+.icc .ic-nm{flex:1;display:flex;flex-direction:column;gap:5px}.icc .ic-nm b{height:7px;width:55%;background:#1a1918;border-radius:2px}.icc .ic-nm i{height:5px;width:35%;background:#e4ddd0;border-radius:2px}
+.icc .ic-pt em{width:18%;height:11px;border-radius:9px;background:var(--pop-t)}
+.icc .ic-tl{position:relative;height:16px;flex:none}
+.icc .ic-tk,.icc .ic-tf{position:absolute;left:5%;right:5%;top:50%;height:3px;margin-top:-1.5px;border-radius:3px;background:#e8e3da}
+.icc .ic-tf{background:var(--pop-d);transform-origin:0 50%;transform:scaleX(var(--k))}
+.icc .ic-tl span{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;border:2px solid var(--pop-d);box-sizing:border-box}
+.icc .ic-rw{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:6%;min-height:0}
+.icc .ic-cd{background:#fbfaf8;border:1px solid #ece8e1;border-radius:6px;padding:7% 8%;min-height:0}
+.icc .ic-br{display:flex;align-items:flex-end;gap:7%}.icc .ic-br i{flex:1;height:var(--h);background:var(--pop-t);border-radius:2px 2px 0 0}.icc .ic-br i.d{background:var(--pop-d)}
+.icc .ic-ck{display:flex;flex-direction:column;justify-content:space-around}
+.icc .ic-ck p{display:flex;align-items:center;gap:7px;margin:0}.icc .ic-ck s{width:12px;height:12px;flex:none;border-radius:3px;border:1.5px solid var(--pop-d);box-sizing:border-box;box-shadow:inset 0 0 0 2px #fff}.icc .ic-ck i{height:5px;background:#e4ddd0;border-radius:2px}
+/* canva */
+.icv{display:grid;grid-template-columns:auto 1fr;grid-template-rows:100%;gap:9%;align-items:center}
+.icv .iv-ph{height:100%;aspect-ratio:9/17;box-sizing:border-box;background:#fff;border:2.5px solid #1a1918;border-radius:14px;padding:9% 8%;display:flex;flex-direction:column;gap:5%;box-shadow:0 12px 24px -16px rgb(0 0 0 / .5)}
+.icv .iv-ph>b{height:4%;width:40%;background:#1a1918;border-radius:2px;flex:none}
+.icv .iv-im{position:relative;flex:1;border-radius:6px;overflow:hidden;background:repeating-conic-gradient(#eceae6 0 25%,#fff 0 50%) 0 0/10px 10px}
+.icv .iv-bg{position:absolute;inset:0;background:linear-gradient(160deg,#c3a6f2,#ffd6ad);transform-origin:100% 50%;transform:scaleX(calc(1 - var(--k)))}
+.icv .iv-su i{position:absolute;left:50%;top:24%;width:30%;aspect-ratio:1;margin-left:-15%;border-radius:50%;background:#f3c9a8}
+.icv .iv-su s{position:absolute;left:50%;bottom:0;width:62%;height:38%;margin-left:-31%;border-radius:50% 50% 0 0/60% 60% 0 0;background:var(--pop-d);text-decoration:none}
+.icv .iv-sp{position:absolute;right:7%;top:6%;width:22%;aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 4px 10px -4px rgb(0 0 0 / .35)}.icv .iv-sp svg{width:60%;fill:var(--pop-d)}
+.icv .iv-l{height:4%;width:80%;background:#e4ddd0;border-radius:2px;flex:none}.icv .iv-l.s{width:55%}
+.icv .iv-ph em{height:9%;flex:none;border-radius:99px;background:var(--pop-d)}
+.icv .iv-ch{position:relative;height:72%;background:#fff;border:1px solid #e3ded5;border-radius:10px;padding:8% 9% 0;box-sizing:border-box;box-shadow:0 12px 24px -18px rgb(0 0 0 / .45)}
+.icv .iv-bars{height:100%;display:flex;align-items:flex-end;gap:12%}
+.icv .iv-bars i{flex:1;height:var(--h);background:#e4ddd0;border-radius:4px 4px 0 0}.icv .iv-bars i.d{background:var(--pop-d)}
+.icv .iv-base{position:absolute;left:9%;right:9%;bottom:0;height:2px;background:#1a1918}
+.icv .iv-up{position:absolute;right:6%;top:-9%;width:16%;aspect-ratio:1;border-radius:50%;background:#cdefe0;border:2px solid #fff;display:grid;place-items:center;box-shadow:0 4px 10px -4px rgb(0 0 0 / .35)}.icv .iv-up svg{width:62%;fill:#0f4d33}
+/* fill em */
+.ife .if-b{position:relative;height:100%;display:flex;gap:8px}
+.ife .if-c{flex:1;background:#f4f1eb;border-radius:7px;padding:5px}.ife .if-c b{display:block;height:6px;margin:6% 4%;background:var(--pop-d);border-radius:2px;opacity:.85}
+.ife .if-k,.ife .if-mv{position:absolute;top:calc(15% + var(--s)*28%);left:calc(5px + var(--c)*((100% - 24px)/4 + 8px));width:calc((100% - 24px)/4 - 10px);height:23%;box-sizing:border-box;background:#fff;border:1px solid #e6e1d8;border-radius:5px;display:flex;align-items:center;gap:7px;padding:0 8px}
+.ife .if-k span,.ife .if-mv span{width:16px;height:16px;border-radius:50%;flex:none}
+.ife .if-k p,.ife .if-mv p{flex:1;display:flex;flex-direction:column;gap:4px;margin:0}.ife p b{height:6px;width:85%;background:#1a1918;border-radius:2px;opacity:.75}.ife p i{height:5px;width:55%;background:#e4ddd0;border-radius:2px}
+.ife .if-mv{--c:0;--s:1;border:1.5px solid var(--pop-d);box-shadow:0 10px 18px -10px rgb(0 0 0 / .45);transform:translateX(calc(var(--k)*(100% + 18px)));z-index:2}
+.ife .if-mv span{background:var(--pop-d)}
+.ife .if-ok{position:absolute;right:-4px;top:calc(15% + 28% - 7%);width:18px;height:18px;border-radius:50%;background:#cdefe0;border:2px solid #fff;z-index:3;box-shadow:0 3px 8px -3px rgb(0 0 0 / .4)}
+.ife .if-ok::after{content:"";position:absolute;left:4.5px;top:4px;width:6px;height:3px;border-left:2px solid #0f4d33;border-bottom:2px solid #0f4d33;transform:rotate(-45deg)}
+/* resume */
+.irt{display:grid;grid-template-columns:46% 1fr;grid-template-rows:100%;gap:8%;align-items:center}
+.irt .ir-d{position:relative;height:100%;box-sizing:border-box;background:#fff;border:1px solid #e3ded5;border-radius:6px;padding:8% 9%;display:flex;flex-direction:column;gap:4.5%;box-shadow:0 14px 26px -18px rgb(0 0 0 / .5)}
+.irt .ir-h{display:flex;align-items:center;gap:7%;margin-bottom:3%}.irt .ir-h span{width:20%;aspect-ratio:1;border-radius:50%;background:var(--pop-t);flex:none}
+.irt .ir-h p{flex:1;display:flex;flex-direction:column;gap:5px;margin:0}.irt .ir-h b{height:7px;width:80%;background:#1a1918;border-radius:2px}.irt .ir-h i{height:5px;width:50%;background:#e4ddd0;border-radius:2px}
+.irt .ir-d u{display:block;height:5px;width:32%;background:var(--pop-d);border-radius:2px;margin-top:3%;flex:none}
+.irt .ir-d>i{height:4px;background:#e4ddd0;border-radius:2px;flex:none}
+.irt .ir-sp{position:absolute;right:-13%;top:44%;width:24%;aspect-ratio:1;border-radius:50%;background:#8b74e0;display:grid;place-items:center;box-shadow:0 0 0 6px color-mix(in srgb,#8b74e0 22%,transparent);animation:genP 2.4s ease-in-out infinite}
+.irt .ir-sp svg{width:56%;fill:#fff}
+.irt .ir-r{height:100%;display:flex;flex-direction:column;gap:8%;justify-content:center}
+.irt .ir-g{position:relative;align-self:center;width:52%;aspect-ratio:1;background:#fff;border-radius:50%;padding:8%;box-sizing:border-box;box-shadow:0 12px 24px -18px rgb(0 0 0 / .45)}
+.irt .ir-g svg{width:100%;height:100%;transform:rotate(-90deg)}.irt .ir-g circle{fill:none;stroke:#ece8e1;stroke-width:6}
+.irt .ir-g .ir-gf{stroke:var(--pop-d);stroke-linecap:round;stroke-dasharray:100 100;stroke-dashoffset:calc((100 - 88*var(--k))*1px)}
+.irt .ir-ok{position:absolute;right:-4%;top:-4%;width:26%;aspect-ratio:1;border-radius:50%;background:#cdefe0;border:2px solid #fff;box-sizing:border-box}
+.irt .ir-ok::after{content:"";position:absolute;left:28%;top:28%;width:38%;height:20%;border-left:2px solid #0f4d33;border-bottom:2px solid #0f4d33;transform:rotate(-45deg)}
+.irt .ir-t{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.irt .ir-t div{aspect-ratio:3/4;background:#fff;border:1px solid #e3ded5;border-radius:4px;padding:10% 12%;box-sizing:border-box;display:flex;flex-direction:column;gap:9%}
+.irt .ir-t b{height:18%;background:var(--c);border-radius:2px}.irt .ir-t i{height:6%;background:#e4ddd0;border-radius:2px}
+.irt .ir-t .ir-sel{border:1.5px solid var(--pop-d);box-shadow:0 0 0 3px color-mix(in srgb,var(--pop-d) 15%,transparent)}
+@keyframes k0_6{0%,0%{--k:0}6%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k16_22{0%,16%{--k:0}22%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k34_40{0%,34%{--k:0}40%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k52_58{0%,52%{--k:0}58%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k56_62{0%,56%{--k:0}62%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k59_65{0%,59%{--k:0}65%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k62_68{0%,62%{--k:0}68%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k65_71{0%,65%{--k:0}71%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k68_74{0%,68%{--k:0}74%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k71_77{0%,71%{--k:0}77%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k74_80{0%,74%{--k:0}80%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k60_66{0%,60%{--k:0}66%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k67_73{0%,67%{--k:0}73%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k0_55{0%,0%{--k:0}55%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k44_50{0%,44%{--k:0}50%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k49_55{0%,49%{--k:0}55%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k54_60{0%,54%{--k:0}60%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k6_38{0%,6%{--k:0}38%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k4_10{0%,4%{--k:0}10%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k40_46{0%,40%{--k:0}46%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k66_72{0%,66%{--k:0}72%,86%{--k:1}96%,100%{--k:0}}
+@keyframes kmv{0%,12%{--k:0;opacity:1}22%,32%{--k:1}42%,52%{--k:2}62%{--k:3}86%{--k:3;opacity:1}91%{--k:3;opacity:0}93%{--k:0;opacity:0}100%{--k:0;opacity:1}}
+@keyframes k8_14{0%,8%{--k:0}14%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k13_19{0%,13%{--k:0}19%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k18_24{0%,18%{--k:0}24%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k26_32{0%,26%{--k:0}32%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k31_37{0%,31%{--k:0}37%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k45_51{0%,45%{--k:0}51%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k50_56{0%,50%{--k:0}56%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k14_60{0%,14%{--k:0}60%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k58_64{0%,58%{--k:0}64%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k64_70{0%,64%{--k:0}70%,86%{--k:1}96%,100%{--k:0}}
+@keyframes k72_78{0%,72%{--k:0}78%,86%{--k:1}96%,100%{--k:0}}
 </style>
 </head>
 <body style="background:#ecebe7;color:#1a1918">
@@ -1080,14 +1185,18 @@ a.mw:hover{transform:rotate(0) translateY(-4px)}
 <script>
 {
 const V={
-gen:`<div class="gen" role="img" aria-label="An approved homepage turned into a full set of desktop and mobile pages"><div class="gh"><b></b><i class="hr"></i><div class="r3"><i></i><i></i><i></i></div><i class="ln"></i><i class="ln s"></i><div class="r3"><i></i><i></i></div><b style="margin-top:auto"></b><span class="ok"></span></div><div class="gl"><span><svg viewBox="0 0 24 24"><path d="M12 1.5c.6 4.9 2.6 8.1 9.5 10.5-6.9 2.4-8.9 5.6-9.5 10.5-.6-4.9-2.6-8.1-9.5-10.5C9.4 9.6 11.4 6.4 12 1.5z"/></svg></span></div><div class="gq"><div class="gpg" style="--d:0s;--c:#fdcef2"><b></b><i class="hr"></i><div class="r3"><i></i><i></i><i></i></div></div><div class="gpg" style="--d:0.25s;--c:#ffe2b8"><b></b><i class="hr"></i><div class="r3"><i></i><i></i><i></i></div></div><div class="gpg" style="--d:0.5s;--c:#cdefe0"><b></b><i class="hr"></i><div class="r3"><i></i><i></i><i></i></div></div><div class="gpg" style="--d:0.75s;--c:#d9e6fb"><b></b><i class="hr"></i><div class="r3"><i></i><i></i><i></i></div></div><div class="gpg" style="--d:1s;--c:#fdcef2"><b></b><i class="hr"></i><div class="r3"><i></i><i></i><i></i></div></div><div class="gpg" style="--d:1.25s;--c:#e6dcff"><b></b><i class="hr"></i><div class="r3"><i></i><i></i><i></i></div></div><div class="gpg gph" style="--d:1.5s;--c:#ffe2b8"><b></b><i class="hr"></i><i class="r1"></i><i class="r1"></i><i class="r1"></i></div><div class="gpg gph" style="--d:1.75s;--c:#cdefe0"><b></b><i class="hr"></i><i class="r1"></i><i class="r1"></i><i class="r1"></i></div><div class="gpg hf" style="--d:2s"></div></div></div>`,
+icc:`<div class="ill icc" role="img" aria-label="A patient record that follows the care journey from prenatal to postpartum"><div class="ic-w"><div class="ic-sd"><i></i><i></i><i></i><i></i><i></i></div><div class="ic-m"><div class="an pi ic-pt" style="animation-name:k0_6"><span class="ic-av"></span><div class="ic-nm"><b></b><i></i></div><em></em></div><div class="ic-tl"><div class="ic-tk"></div><div class="an ic-tf" style="animation-name:k0_55"></div><span class="an fl" style="animation-name:k0_6;left:5%"></span><span class="an fl" style="animation-name:k16_22;left:35%"></span><span class="an fl" style="animation-name:k34_40;left:65%"></span><span class="an fl" style="animation-name:k52_58;left:95%"></span></div><div class="ic-rw"><div class="ic-cd ic-br"><i class="an gy" style="animation-name:k56_62;--h:38%"></i><i class="an gy" style="animation-name:k59_65;--h:52%"></i><i class="an gy" style="animation-name:k62_68;--h:44%"></i><i class="an gy" style="animation-name:k65_71;--h:63%"></i><i class="an gy" style="animation-name:k68_74;--h:58%"></i><i class="an gy d" style="animation-name:k71_77;--h:80%"></i><i class="an gy d" style="animation-name:k74_80;--h:92%"></i></div><div class="ic-cd ic-ck"><p><s class="an fl" style="animation-name:k60_66"></s><i style="width:78%"></i></p><p><s class="an fl" style="animation-name:k67_73"></s><i style="width:62%"></i></p><p><s class="an fl" style="animation-name:k74_80"></s><i style="width:70%"></i></p></div></div></div></div></div>`,
+icv:`<div class="ill icv" role="img" aria-label="A phone removing a photo background, next to sign-ups rising"><div class="iv-ph"><b></b><div class="iv-im"><div class="an iv-bg" style="animation-name:k6_38"></div><div class="iv-su"><i></i><s></s></div><span class="an pi iv-sp" style="animation-name:k4_10"><svg viewBox="0 0 24 24"><path d="M12 1.5c.6 4.9 2.6 8.1 9.5 10.5-6.9 2.4-8.9 5.6-9.5 10.5-.6-4.9-2.6-8.1-9.5-10.5C9.4 9.6 11.4 6.4 12 1.5z"/></svg></span></div><i class="iv-l"></i><i class="iv-l s"></i><em class="an pi" style="animation-name:k40_46"></em></div><div class="iv-ch"><div class="iv-bars"><i class="an gy" style="animation-name:k44_50;--h:34%"></i><i class="an gy" style="animation-name:k49_55;--h:42%"></i><i class="an gy" style="animation-name:k54_60;--h:50%"></i><i class="an gy d" style="animation-name:k59_65;--h:88%"></i></div><span class="an pi iv-up" style="animation-name:k66_72"><svg viewBox="0 0 24 24"><path d="M12 5l7 7h-4.5v7h-5v-7H5z"/></svg></span><i class="iv-base"></i></div></div>`,
+ife:`<div class="ill ife" role="img" aria-label="A hiring board where one candidate moves through every step"><div class="if-b"><div class="if-c"><b style="width:56%"></b></div><div class="if-c"><b style="width:44%"></b></div><div class="if-c"><b style="width:62%"></b></div><div class="if-c"><b style="width:38%"></b></div><div class="if-k" style="--c:0;--s:0"><span style="background:#f3c9a8"></span><p><b></b><i></i></p></div><div class="if-k" style="--c:0;--s:2"><span style="background:#cdefe0"></span><p><b></b><i></i></p></div><div class="if-k" style="--c:1;--s:0"><span style="background:#ddd3ff"></span><p><b></b><i></i></p></div><div class="if-k" style="--c:1;--s:2"><span style="background:#fdcef2"></span><p><b></b><i></i></p></div><div class="if-k" style="--c:2;--s:0"><span style="background:#d3e8f8"></span><p><b></b><i></i></p></div><div class="if-k" style="--c:3;--s:0"><span style="background:#ffefa0"></span><p><b></b><i></i></p></div><div class="an if-mv" style="animation-name:kmv"><span></span><p><b></b><i></i></p></div><span class="an pi if-ok" style="animation-name:k62_68"></span></div></div>`,
+irt:`<div class="ill irt" role="img" aria-label="A resume being written with AI help, an ATS score filling up and templates to pick from"><div class="ir-d"><div class="ir-h"><span></span><p><b></b><i></i></p></div><u></u><i class="an gx" style="animation-name:k8_14;width:92%"></i><i class="an gx" style="animation-name:k13_19;width:78%"></i><i class="an gx" style="animation-name:k18_24;width:86%"></i><u></u><i class="an gx" style="animation-name:k26_32;width:84%"></i><i class="an gx" style="animation-name:k31_37;width:70%"></i><u></u><i class="an gx" style="animation-name:k40_46;width:88%"></i><i class="an gx" style="animation-name:k45_51;width:64%"></i><i class="an gx" style="animation-name:k50_56;width:76%"></i><span class="ir-sp"><svg viewBox="0 0 24 24"><path d="M12 1.5c.6 4.9 2.6 8.1 9.5 10.5-6.9 2.4-8.9 5.6-9.5 10.5-.6-4.9-2.6-8.1-9.5-10.5C9.4 9.6 11.4 6.4 12 1.5z"/></svg></span></div><div class="ir-r"><div class="ir-g"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" pathLength="100"/><circle class="an ir-gf" style="animation-name:k14_60" cx="20" cy="20" r="15" pathLength="100"/></svg><span class="an pi ir-ok" style="animation-name:k58_64"></span></div><div class="ir-t"><div class="an pi" style="animation-name:k64_70;--c:#fdcef2"><b></b><i></i><i></i><i></i></div><div class="an pi ir-sel" style="animation-name:k68_74;--c:#ffd88a"><b></b><i></i><i></i><i></i></div><div class="an pi" style="animation-name:k72_78;--c:#cdefe0"><b></b><i></i><i></i><i></i></div></div></div></div>`,
+gen:`<div class="ill gen" role="img" aria-label="An approved homepage turned into a full set of desktop and mobile pages"><div class="gh"><b></b><i class="hr"></i><div class="r3"><i></i><i></i><i></i></div><i class="ln"></i><i class="ln s"></i><div class="r3"><i></i><i></i></div><b style="margin-top:auto"></b><span class="ok"></span></div><div class="gl"><span><svg viewBox="0 0 24 24"><path d="M12 1.5c.6 4.9 2.6 8.1 9.5 10.5-6.9 2.4-8.9 5.6-9.5 10.5-.6-4.9-2.6-8.1-9.5-10.5C9.4 9.6 11.4 6.4 12 1.5z"/></svg></span></div><div class="gq"><div class="gpg" style="--d:0s;--c:#fdcef2"><b></b><i class="hr"></i><div class="r3"><i></i><i></i><i></i></div></div><div class="gpg" style="--d:0.25s;--c:#ffe2b8"><b></b><i class="hr"></i><div class="r3"><i></i><i></i><i></i></div></div><div class="gpg" style="--d:0.5s;--c:#cdefe0"><b></b><i class="hr"></i><div class="r3"><i></i><i></i><i></i></div></div><div class="gpg" style="--d:0.75s;--c:#d9e6fb"><b></b><i class="hr"></i><div class="r3"><i></i><i></i><i></i></div></div><div class="gpg" style="--d:1s;--c:#fdcef2"><b></b><i class="hr"></i><div class="r3"><i></i><i></i><i></i></div></div><div class="gpg" style="--d:1.25s;--c:#e6dcff"><b></b><i class="hr"></i><div class="r3"><i></i><i></i><i></i></div></div><div class="gpg gph" style="--d:1.5s;--c:#ffe2b8"><b></b><i class="hr"></i><i class="r1"></i><i class="r1"></i><i class="r1"></i></div><div class="gpg gph" style="--d:1.75s;--c:#cdefe0"><b></b><i class="hr"></i><i class="r1"></i><i class="r1"></i><i class="r1"></i></div><div class="gpg hf" style="--d:2s"></div></div></div>`,
 pipe:`<div class="pipe">${["Type","Components","Desktop","Mobile","Navigation","Assets","Images","Handoff"].map((t,i)=>`<div class="st${i<3?" done":""}">${t}<small>${i<3?"rolled out":"next"}</small></div>`).join("")}</div>`,
 badges:`<div class="badges"><div class="badge">W3 Awards</div><div class="badge">Web Excellence Awards</div></div>`,
 ring:`<div class="phone"><div style="padding:14px 12px;font-size:12px;font-weight:600">Fitra</div><svg viewBox="0 0 120 120" style="width:70%;margin:10px auto"><circle cx="60" cy="60" r="46" fill="none" stroke="var(--line)" stroke-width="12"/><circle cx="60" cy="60" r="46" fill="none" stroke="var(--ink)" stroke-width="12" stroke-linecap="round" stroke-dasharray="210 290" transform="rotate(-90 60 60)"/></svg><div style="display:grid;gap:7px;padding:12px"><div class="fld m"></div><div class="fld"></div><div class="fld s"></div></div></div>`
 };
 const vis=v=>v.startsWith("img/")?`<img src="${v}" alt="">`:V[v];
 const C={
-"canva-bg-remover":{lab:"Canva · UX research · 2022",title:"+28% sign-ups from one mobile audit",card:"A mobile UX audit of Canva’s Background Remover SEM page: competitor research, a user journey map, and a redesigned Pro sign-up flow.",tint:"t-lav",vis:"img/canva-signup.jpg",
+"canva-bg-remover":{lab:"Canva · UX research · 2022",title:"+28% sign-ups from one mobile audit",card:"A mobile UX audit of Canva’s Background Remover SEM page: competitor research, a user journey map, and a redesigned Pro sign-up flow.",tint:"t-lav",vis:"icv",
 h1:"Canva BG Remover, SEM mobile audit",hero:"img/canva-cover.jpg",
 sum:"A mobile UX audit of Canva’s Background Remover SEM landing page, identifying friction in the Pro sign up flow, benchmarking competitors, and proposing a redesigned experience that led to a 28% increase in sign ups and a 15% increase in Pro conversions.",
 meta:[["Prepared for","Canva"],["Date","February to March 2022"],["Role","UX designer and researcher"],["Type","Existing brand, redesign"]],
@@ -1127,7 +1236,7 @@ notes:[["m","This section is great, but we can further improve by switching the 
 {k:"Prototype",h:"Working prototype",p:["Prototype 1 task: swipe the bar on the section that shows a dog with half a background and half with removed background.","Prototype 2 task: hover on the button that says Erase and click the button. Do the same on the Restore button.","Here is a quick recreation of both."],demo:1},
 {k:"Results",h:"What this means for any product I build",p:["This project is conversion design backed by real research and a measured result: a 28% lift in sign ups and 15% lift in Pro conversions, driven by removing friction from a high intent flow. Any product lives or dies on exactly this, getting people through sign up and activation without losing them to confusion or doubt. The discipline here (find the friction with research, fix it with intent, and move a real business metric) carries into any onboarding or conversion flow."]}
 ]},
-"codev-fill-em":{lab:"CoDev · Systems web app · 2024",title:"Fill Em: one dashboard for every step of a job application",card:"CoDev’s candidate dashboard and recruiter views, shaped by a feedback round with the recruitment team and prioritized for the MVP.",tint:"t-peach",vis:"img/codev-v12.jpg",
+"codev-fill-em":{lab:"CoDev · Systems web app · 2024",title:"Fill Em: one dashboard for every step of a job application",card:"CoDev’s candidate dashboard and recruiter views, shaped by a feedback round with the recruitment team and prioritized for the MVP.",tint:"t-peach",vis:"ife",
 h1:"Fill Em Project, CoDev",hero:"img/codev-v12.jpg",
 sum:"A candidate dashboard inside CoDev’s internal portal, so applicants always know where they stand, what to do next and who to talk to, with matching views for recruiters.",
 meta:[["Prepared for","CoDev"],["Date","2024"],["Role","Lead UI/UX Designer"],["Platform","Web app, internal portal"]],
@@ -1157,7 +1266,7 @@ quad:[["High impact, low effort",["Showing recruiter’s name","Urgently looking
 {k:"Iterations",h:"From version 11 to version 12",p:["Event details started with three response buttons at the bottom (Going, No, Propose a New Time). In version 12 the response moved into one status control in the header, so the agenda gets the space."],grid2:[["img/codev-v11.jpg","Version 11"],["img/codev-v12.jpg","Version 12"]]},
 {k:"Final product",h:"Polished screens",p:["Candidates see their job, stage, next interview, to-dos and recruiter in one screen. Recruiters see their schedule, to-dos and candidates, can filter their full candidate list, and open each candidate’s profile."],figs:[["img/codev-v12.jpg","Candidate dashboard with event details"],["img/codev-recruiter.jpg","Recruiter dashboard"],["img/fe-all-candidates.jpg","All my candidates, with filters"],["img/fe-candidate-profile.jpg","Candidate profile"]]}
 ]},
-clientcare:{lab:"ClientCare · Healthcare · 2022 to 2026",title:"An EHR shaped around the care journey",card:"A comprehensive digital record system for midwives, from prenatal intake to postpartum care and billing, designed end to end.",tint:"t-mint",vis:"img/cc-dashboard.jpg",
+clientcare:{lab:"ClientCare · Healthcare · 2022 to 2026",title:"An EHR shaped around the care journey",card:"A comprehensive digital record system for midwives, from prenatal intake to postpartum care and billing, designed end to end.",tint:"t-mint",vis:"icc",
 h1:"ClientCare EHR System",hero:"img/cc-hero.jpg",
 sum:"A comprehensive digital record system for midwives. Effortlessly manage maternity care with an intuitive, all-in-one system designed to streamline patient records, automate workflows, and enhance midwife-patient interactions.",
 meta:[["Prepared for","A midwifery practice"],["Date","2022 to 2026"],["Type","High-fidelity prototype"],["Platform","Web-app native"],["Core involvement","Research, UX/UI Design, Design Systems, Healthcare Efficiency, Patient Experience"],["Design tools","Figma, Adobe Illustrator, Paper, Notion"]],
@@ -1188,7 +1297,7 @@ feat:[["Analytics & Reporting Dashboard","Offers insightful data visualizations 
 {k:"Outcome",h:"Outcome",p:["Delivered a complete, coherent EHR covering the full care journey from prenatal intake through labor documentation to postpartum follow up, taken from discovery all the way to developer handoff as the sole designer. The work was validated with clinical staff throughout and documented in a 150+ slide stakeholder deck that made every design decision and tradeoff legible to non designers, including people who understood the medicine far better than the software. The result a practice could actually adopt: a system shaped around real clinical workflow rather than one clinicians had to work around."]},
 {k:"Reflection",h:"What I carry into every product",p:["Designing ClientCare taught me to treat trust and accuracy as the primary design constraint, not a finishing layer. Every decision was filtered through “what happens if a user under pressure misreads this,” the mindset any product demands when the stakes are real and the cost of a mistake is high."]}
 ]},
-"resume-templates":{lab:"Semiologie · AI web app · 2025",title:"ResumeTemplate: an AI resume builder for ATS-optimized resumes",card:"Craft professional, ATS-friendly resumes effortlessly with advanced AI generation and intuitive design tools.",tint:"t-butter",vis:"img/rt-templates.jpg",
+"resume-templates":{lab:"Semiologie · AI web app · 2025",title:"ResumeTemplate: an AI resume builder for ATS-optimized resumes",card:"Craft professional, ATS-friendly resumes effortlessly with advanced AI generation and intuitive design tools.",tint:"t-butter",vis:"irt",
 h1:"ResumeTemplate: AI-powered resume builder for ATS-optimized resumes",hero:"img/rt-hero2.jpg",
 sum:"Craft professional, ATS-friendly resumes effortlessly with advanced AI generation and intuitive design tools.",
 meta:[["Prepared for","ResumeTemplates.com, at Semiologie"],["Date","2025"],["Type","High-fidelity conceptual prototype"],["Platform","Web-app native"],["Core involvement","Research, UX design, UI design, Design Systems, Illustration, Branding"],["Design tools","Figma, Prototype, Adobe Illustrator, Acrobat, and Paper"]],
