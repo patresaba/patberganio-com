@@ -977,6 +977,16 @@ a.mw:hover{transform:rotate(0) translateY(-4px)}
 @keyframes k30_72{0%,30%{--k:0}72%,86%{--k:1}96%,100%{--k:0}}
 @keyframes k14_20{0%,14%{--k:0}20%,86%{--k:1}96%,100%{--k:0}}
 @keyframes k30_78{0%,30%{--k:0}78%,86%{--k:1}96%,100%{--k:0}}
+
+.mw-ph.aw{position:relative;display:block;--pop-d:#1a1918}
+.mw-ph.aw .hd{width:100%;height:100%;object-fit:cover;object-position:0 0;transform-origin:0 0;transform:scale(calc(1 + .04*var(--k)))}
+.mw-ph.aw .an{animation-duration:6s;animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.3,.7,.3,1)}
+.mw-ph.aw .pi{opacity:calc(.0 + 1*var(--k));transform:translateY(calc((1 - var(--k))*8px)) scale(calc(.92 + .08*var(--k)))}
+.mw-ph.aw .bds{position:absolute;right:4%;top:19%;display:flex;gap:5px;justify-content:flex-end;width:92%}.mw-ph.aw .bds .bd{width:34%}
+.mw-ph.aw .bd{height:auto;object-fit:contain;filter:drop-shadow(0 8px 12px rgb(0 0 0 / .35))}
+.mw-ph.aw .tro{position:absolute;right:3%;bottom:3%;height:68%;width:auto;object-fit:contain;filter:drop-shadow(0 10px 14px rgb(0 0 0 / .4))}
+@media (prefers-reduced-motion:reduce){.mw-ph.aw .an{animation:none}}
+@keyframes k0_80{0%,0%{--k:0}80%,86%{--k:1}96%,100%{--k:0}}
 </style>
 </head>
 <body style="background:#ecebe7;color:#1a1918">
@@ -1322,11 +1332,11 @@ const ALL=Object.assign({},C,M),ids=Object.keys(ALL);
 
 document.getElementById("cards").innerHTML=Object.keys(C).map((id,i)=>{const c=C[id];return `<a class="wcard ${c.tint.replace("t-","pc-")}" href="#${id}" style="--i:${i}"><div class="txt"><span class="lab">${c.lab}</span><h3>${c.title}</h3><p class="mute">${c.card}</p><span class="pill go">View case study ↗</span></div><div class="vis ${c.tint}">${vis(c.vis)}</div></a>`}).join("");
 const MW=[
-{id:"myres",href:"#myres",c:"pink",meta:"WISE Digital Partners · Web · Award winner",t:"MYRES",d:"Recognized at the W3 Awards and the Web Excellence Awards",vis:'<img src="img/award/myres.jpg" alt="MYRES Advisory, Tax, Wealth logo">'},
-{id:"marks",href:"https://we-awards.com/winner/marks-wealth/",ext:1,c:"blue",meta:"WISE Digital Partners · Web · Award winner",t:"Marks Wealth",d:"Recognized at the Web Excellence Awards",vis:'<img src="img/award/marks-wealth.jpg" alt="Marks Wealth Management website mockups">'},
-{id:"insignia",href:"https://enter.amcpros.com/marcom/entry/insignia-two-distinct-brands-one-cohesive-digital-identity/",ext:1,c:"peach",meta:"WISE Digital Partners · Web · Award winner",t:"Insignia Mortgage",d:"Platinum, MarCom Awards: Website Redesign",vis:'<img src="img/award/insignia.jpg" alt="Insignia Mortgage website showcase">'},
+{id:"myres",href:"#myres",c:"pink",meta:"WISE Digital Partners · Web · Award winner",t:"MYRES",d:"Recognized at the W3 Awards and the Web Excellence Awards",vis:'<img class="an hd" src="img/award/myres-hd.jpg" alt="MYRES CPA homepage header" loading="lazy" decoding="async" style="animation-name:k0_80"><div class="bds"><img class="an pi bd" src="img/award/w3-chip.png" alt="w3 Awards" loading="lazy" decoding="async" style="animation-name:k14_20"><img class="an pi bd" src="img/award/wea-s17.png" alt="Web Excellence Awards Winner, Season 17" loading="lazy" decoding="async" style="animation-name:k24_30"></div>'},
+{id:"marks",href:"https://we-awards.com/winner/marks-wealth/",ext:1,c:"blue",meta:"WISE Digital Partners · Web · Award winner",t:"Marks Wealth",d:"Recognized at the Web Excellence Awards",vis:'<img class="an hd" src="img/award/marks-hd.jpg" alt="Marks Wealth Management homepage header" loading="lazy" decoding="async" style="animation-name:k0_80"><div class="bds"><img class="an pi bd" src="img/award/wea-s19.png" alt="Web Excellence Awards Winner, Season 19" loading="lazy" decoding="async" style="animation-name:k16_22"></div>'},
+{id:"insignia",href:"https://enter.amcpros.com/marcom/entry/insignia-two-distinct-brands-one-cohesive-digital-identity/",ext:1,c:"peach",meta:"WISE Digital Partners · Web · Award winner",t:"Insignia Mortgage",d:"Platinum, MarCom Awards: Website Redesign",vis:'<img class="an hd" src="img/award/insignia-hd.jpg" alt="Insignia Mortgage homepage header" loading="lazy" decoding="async" style="animation-name:k0_80"><img class="an pi tro" src="img/award/marcom-platinum.png" alt="2026 MarCom Platinum Winner" loading="lazy" decoding="async" style="animation-name:k16_22">'},
 {id:"fitra",href:"#fitra",c:"mint",meta:"2026 · Mobile · Personal project",t:"Fitra",d:"A fitness app my family actually uses",vis:'<img src="img/fitra/card.jpg" alt="Fitra app Today screen">'}];
-document.getElementById("more").innerHTML=MW.map((w,i)=>{const tag=w.href?"a":"div";return `<${tag} class="mw mw-${w.c}"${w.href?` href="${w.href}"`:""}${w.ext?' target="_blank" rel="noopener"':""} style="--r:${[-1.5,1.2,-.8,1.6][i]}deg"><span class="tape" aria-hidden="true"></span><div class="mw-ph">${w.vis}</div><p class="mw-meta"><span class="mw-open">${w.href?(w.ext?"visit ↗":"open ↗"):"soon"}</span>${w.meta}</p><h3>${w.t}</h3><p class="mw-d">${w.d}</p></${tag}>`}).join("");
+document.getElementById("more").innerHTML=MW.map((w,i)=>{const tag=w.href?"a":"div";return `<${tag} class="mw mw-${w.c}"${w.href?` href="${w.href}"`:""}${w.ext?' target="_blank" rel="noopener"':""} style="--r:${[-1.5,1.2,-.8,1.6][i]}deg"><span class="tape" aria-hidden="true"></span><div class="mw-ph${w.id==="fitra"?"":" aw"}">${w.vis}</div><p class="mw-meta"><span class="mw-open">${w.href?(w.ext?"visit ↗":"open ↗"):"soon"}</span>${w.meta}</p><h3>${w.t}</h3><p class="mw-d">${w.d}</p></${tag}>`}).join("");
 const shot=(a,t)=>`<figure class="shot ${t||"t-mist"}"><img src="${a[0]}" alt="${a[1]}"><figcaption>${a[1]}</figcaption></figure>`;
 const esc=t=>t;
 const fg=a=>`<figure class="shot t-mist"><img src="${a[0]}" alt="${a[1]}"><figcaption>${a[1]}</figcaption></figure>`;
