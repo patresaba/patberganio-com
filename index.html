@@ -584,6 +584,7 @@ transform:translate(calc(var(--d)*6px),calc(var(--d)*-5px)) rotate(calc(var(--d)
 
 @keyframes flap{0%{transform:scaleY(1)}50%{transform:scaleY(.25)}100%{transform:scaleY(1)}}
 .stk-svg{fill:#fff;overflow:visible;filter:url(#stk) drop-shadow(0 6px 8px rgb(0 0 0 / .18));width:auto}
+.stk-svg{will-change:transform;backface-visibility:hidden}
 .doodle.stk-svg{opacity:1}
 .n-cta{text-align:center;display:grid;justify-items:center;gap:14px}
 .ticket{display:grid;gap:4px;justify-items:start;background:#fbf3d9;border:2px solid #1a1918;border-radius:12px;padding:12px 22px 12px 20px;text-decoration:none;box-shadow:0 0 0 5px #fff,0 14px 24px -14px rgb(0 0 0 / .45);transform:rotate(-2deg);transition:transform .2s}
