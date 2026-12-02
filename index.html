@@ -1009,6 +1009,18 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:0}
 /* hero headline (consolidated) */
 .n-hello h1{font-family:Fraunces,Georgia,serif;font-weight:650;letter-spacing:-.03em;margin:14px 0 18px;max-width:100%;text-align:left;text-wrap:wrap;font-size:36px;line-height:1.04}
 @media (max-width:699px){.n-hello h1{font-size:31px;line-height:1.08}.n-hello h1 br{display:none}}
+
+.rsm{display:grid;gap:10px;width:100%;max-width:400px;margin-top:6px}
+.rsm h3{font:600 22px/1.1 Fraunces,Georgia,serif;letter-spacing:-.015em}
+.rsm>p{color:var(--mute);font-size:15px;margin-bottom:4px}
+.rsm-c{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:transform .2s,box-shadow .2s}
+.rsm-c:hover{transform:translateY(-2px);box-shadow:0 14px 26px -18px rgb(0 0 0 / .45)}
+.rsm-c.pri{background:var(--ink);border-color:var(--ink);color:var(--inv)}
+.rsm-t{display:grid;gap:3px}.rsm-t b{font-size:15.5px;font-weight:600}.rsm-t small{font-size:13px;opacity:.85}
+.rsm-c:not(.pri) .rsm-t small{color:var(--mute);opacity:1}
+.rsm-r{display:flex;align-items:center;gap:10px;flex:none}
+.rsm-t em{justify-self:start;margin-bottom:4px;font:500 11.5px/1 Geist,sans-serif;font-style:normal;background:#ffefa0;color:#5c4500;padding:5px 9px;border-radius:99px}
+.rsm-r i{font-style:normal;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;border:1px solid currentColor;font-size:15px}
 </style>
 </head>
 <body style="background:#ecebe7;color:#1a1918">
@@ -1130,7 +1142,9 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:0}
 <div class="xp-l">
 <h2 class="h2big">My experience<br>through the years</h2>
 <p class="mute">10+ years across healthcare, fintech, enterprise SaaS and agency work, from my first design job at 17 to leading WISE's design team.</p>
-<a class="pill soft" href="Pat-Berganio-Resume.pdf" download="Pat-Berganio-Resume.pdf">View resume ↓</a>
+<div class="rsm"><h3>My Resume</h3><p>A little more about my experience, background, and the work I've done.</p>
+<a class="rsm-c pri" href="Pat-Berganio-Resume.pdf" download="Pat-Berganio-Resume.pdf"><span class="rsm-t"><em>Recommended</em><b>ATS-friendly version</b><small>Simple · Scannable · Recruiter-ready</small></span><span class="rsm-r"><i aria-hidden="true">↓</i></span></a>
+<a class="rsm-c" href="Pat-Berganio-Resume-Designed.pdf" download="Pat-Berganio-Resume-Designed.pdf"><span class="rsm-t"><b>Designed version</b><small>Editorial · Expressive · Personal</small></span><span class="rsm-r"><i aria-hidden="true">↓</i></span></a></div>
 </div>
 <ol class="tl" id="tl">
 <li class="tl-next"><span class="dot"></span><span class="yrs hand">2026 to 202?</span><span class="tl-co hand">Your company could be here</span><span class="heart" aria-hidden="true">♥</span></li>
@@ -1481,9 +1495,9 @@ const SV=[["pink","web","Websites and landing pages","Award-winning client websi
 ["peach","aud","UX audits and research","Find out where users drop off before you redesign anything.",["UX audit","Competitor research","Journey mapping","A/B testing","Usability testing"]],
 ["mint","sys","Design systems and DesignOps","Systems and AI-assisted workflows that make a design team faster without lowering the bar.",["Design systems","AI-assisted workflows","Figma MCP","Design QA","Dev-ready handoff"]]];
 const svc=document.getElementById("svc");if(svc)svc.innerHTML=SV.map((s,i)=>`<article class="sv pc-${s[0]}"><span class="ic">${I[s[1]]}</span><span class="no">0${i+1}</span><h3>${s[2]}</h3><p>${s[3]}</p><div class="chips">${s[4].map(c=>`<span class="chip">${c}</span>`).join("")}</div></article>`).join("");
-const EX=[["pink","Jun 2025 to now","WISE Digital Partners","Design Lead","US-based agency, remote",["Promoted to Design Lead six months after joining as Senior UI/UX Designer","Led a team of 8 designers: run design reviews and QA, set the team's design standards, and work directly with clients on scope and priorities","Overhauled the design team's process and structure, boosting team productivity by 40%","Leading WISE's shift to an AI-assisted design-to-production workflow: Figma MCP pipelines, a prompt repository, and agentic ClickUp and Notion integrations, cutting site builds from 12 to 16 weeks to 8","Built a scalable design system used across all client engagements, for faster turnaround and consistent quality","MYRES recognized at the W3 Awards and the Web Excellence Awards"]],
-["peach","Jun 2022 to Jun 2026","ClientCare EHR","Product Designer, contract","Remote",["Individual contributor on a healthcare EHR platform for midwives and OB-GYNs","Ran discovery with clinical staff, defined the information architecture, designed every workflow and screen, and handed off to engineering with specs","Produced 150+ slides walking stakeholders through design decisions, tradeoffs, and the reasoning behind each solution"]],
-["blue","Jun 2022 to Jun 2025","CoDev","Lead UI/UX Designer","Philippines, remote",["Lead Designer for CoDev's Marketing division, a part-time leadership role alongside my main work","Redesigned the UX of internal systems, fixing friction points to make workflows easier for employees company-wide","Built a unified design system for visual and functional consistency across all company projects","Led the corporate website's evolution: expanded content, modernized pages, and a full migration to WordPress"]],
+const EX=[["pink","Jun 2025 to now","WISE Digital Partners","Design Lead","Full-time independent contractor, US-based agency, remote",["Promoted to Design Lead six months after joining as Senior UI/UX Designer","Led a team of 8 designers: run design reviews and QA, set the team's design standards, and work directly with clients on scope and priorities","Overhauled the design team's process and structure, boosting team productivity by 40%","Leading WISE's shift to an AI-assisted design-to-production workflow: Figma MCP pipelines, a prompt repository, and agentic ClickUp and Notion integrations, cutting site builds from 12 to 16 weeks to 8","Built a scalable design system used across all client engagements, for faster turnaround and consistent quality","MYRES recognized at the W3 Awards and the Web Excellence Awards"]],
+["peach","Jun 2022 to Jun 2026","ClientCare EHR","Product Designer, contract","Concurrent contract engagement, remote",["Individual contributor on a healthcare EHR platform for midwives and OB-GYNs","Ran discovery with clinical staff, defined the information architecture, designed every workflow and screen, and handed off to engineering with specs","Produced 150+ slides walking stakeholders through design decisions, tradeoffs, and the reasoning behind each solution"]],
+["blue","Jun 2022 to Jun 2025","CoDev","Lead UI/UX Designer","Full-time, Philippines, remote",["Lead Designer for CoDev's Marketing division","Redesigned the UX of internal systems, fixing friction points to make workflows easier for employees company-wide","Built a unified design system for visual and functional consistency across all company projects","Led the corporate website's evolution: expanded content, modernized pages, and a full migration to WordPress"]],
 ["lav","Oct 2021 to Mar 2022","Canva","Digital Designer","Philippines, remote",["Designed customer-facing web and mobile experiences, working directly with Canva's engineers on implementation","Ran a mobile audit on Canva's BG Remover SEM landing page, increasing sign-ups by 28% and Pro conversions by 15%","Ran A/B tests and turned behavioral data into design improvements at scale"]],
 ["butter","Dec 2020 to Sep 2021","Purplepatch Services","Web UI & UX Designer, freelance","Remote",["Built and sustained an independent design practice outside of regular working hours, partnering with startups, small businesses, and entrepreneurs","Cultivated long-term client relationships through reliable delivery and clear communication"]],
 ["mint","Aug 2020 to Apr 2025","Semiologie","Senior Product Designer","Independent contractor",["Nearly five years at a lean design agency, working directly with clients and cross-functional teams across real estate, education, and SaaS","Led the end-to-end redesign of StorageUnits.com, driving substantial traffic growth and stronger user engagement","Overhauled the ResumeTemplates.com interface, simplifying complex user flows with a fresh, modern design language"]],
