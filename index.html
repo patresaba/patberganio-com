@@ -125,7 +125,9 @@ p{margin:0}
 .nums b{display:block;font-size:clamp(30px,3.6vw,44px);letter-spacing:-.03em;line-height:1;font-weight:600}
 .nums span{font-size:14px;color:var(--mute);display:block;margin-top:6px}
 .jump{position:sticky;top:64px;z-index:10;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);padding:10px 0;margin-top:20px;border-bottom:1px solid var(--line)}
-.jump .wrap{display:flex;gap:6px;overflow-x:auto}
+.jump .wrap{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;--fl:0px;--fr:0px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 var(--fl),#000 calc(100% - var(--fr)),transparent 100%)}
+.jump .wrap::-webkit-scrollbar{display:none}
+.jump .wrap.grab{cursor:grabbing;user-select:none}
 .jump a{flex:none;font-size:14px;padding:6px 12px;border-radius:999px;text-decoration:none;color:var(--mute)}
 @media (hover:hover){.jump a:hover{color:var(--ink);background:var(--card)}}
 .jump a{transition:background .25s,color .25s}.jump a.on{background:var(--ink);color:var(--inv)}
@@ -1631,5 +1633,14 @@ const fix=()=>{const used={};document.querySelectorAll(SEL).forEach(el=>{if(el.o
 if(sc){let L=lab(el);used[L]=(used[L]||0)+1;if(used[L]>1)L+=" "+used[L];el.setAttribute("tabindex","0");el.setAttribute("role","region");el.setAttribute("aria-label",L+", scrollable");el.setAttribute("data-scrollregion","")}
 else if(el.hasAttribute("data-scrollregion")){["tabindex","role","aria-label","data-scrollregion"].forEach(a=>el.removeAttribute(a))}})};
 let t,t2;const q=()=>{clearTimeout(t);clearTimeout(t2);t=setTimeout(fix,250);t2=setTimeout(fix,1200)};new MutationObserver(m=>{if(m.some(r=>[...r.addedNodes].some(n=>n.nodeType===1&&!n.matches?.(".mdots"))))q()}).observe(document.body,{childList:true,subtree:true});addEventListener("resize",q);addEventListener("load",q);q()})();</script>
+<script>
+/* case nav: edge fades show there is more to scroll; mouse drag to scroll */
+(()=>{const fade=w=>{const m=w.scrollWidth-w.clientWidth;w.style.setProperty("--fl",w.scrollLeft>4?"40px":"0px");w.style.setProperty("--fr",m-w.scrollLeft>4?"48px":"0px")};
+document.addEventListener("scroll",e=>{const w=e.target;if(w.matches&&w.matches(".jump .wrap"))fade(w)},true);
+const sweep=()=>document.querySelectorAll(".jump .wrap").forEach(fade);addEventListener("resize",sweep);addEventListener("hashchange",()=>setTimeout(sweep,60));setTimeout(sweep,60);new MutationObserver(()=>setTimeout(sweep,30)).observe(document.body,{childList:true,subtree:true});
+let w=null,x0=0,s0=0,mv=false;document.addEventListener("pointerdown",e=>{const t=e.target.closest&&e.target.closest(".jump .wrap");if(!t||e.pointerType!=="mouse"||e.button!==0||t.scrollWidth<=t.clientWidth+2)return;w=t;x0=e.clientX;s0=t.scrollLeft;mv=false});
+document.addEventListener("pointermove",e=>{if(!w)return;const dx=e.clientX-x0;if(!mv&&Math.abs(dx)<6)return;if(!mv){mv=true;w.classList.add("grab")}w.scrollLeft=s0-dx});
+document.addEventListener("pointerup",()=>{if(!w)return;if(mv){const t=w;t.classList.remove("grab");const stop=ev=>{ev.preventDefault();ev.stopPropagation()};t.addEventListener("click",stop,{capture:true,once:true});setTimeout(()=>t.removeEventListener("click",stop,{capture:true}),60)}w=null})})();
+</script>
 </body>
 </html>
