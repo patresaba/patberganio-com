@@ -1128,6 +1128,23 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:0}
 .rsm-c{flex-direction:column;align-items:flex-start;gap:12px}.rsm-c.sec{gap:8px}
 .fun-vis{height:470px;min-height:0;overflow:hidden}.fun-img img{min-height:0;height:100%}.fun-vis .pbstrip{width:124px}
 @media (max-width:700px){.fun-vis{height:420px}.fun-vis .pbstrip{width:104px}}
+
+/* experience: colour lives in the dates and dots, cards stay neutral */
+#tl li:not(.tl-next) .job{background:#f7f5f1!important;box-shadow:inset 0 0 0 1px #e2ddd4}
+#experience .h2big{font-size:clamp(34px,3.2vw,44px);line-height:1.02}
+/* about: photo collage with tape, a sticky note and stickers */
+#about .about1{max-width:1180px;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:start}
+#about .about1>div:last-child{padding-top:8px}
+.ab-col{position:relative;width:min(360px,100%);height:440px;margin-top:30px}
+.ab-col .ab-note{position:absolute;left:46%;top:34px;width:58%;height:62%;background:#cdefe0;transform:rotate(6deg);box-shadow:0 14px 26px -18px rgb(0 0 0/.35)}
+.ab-col .ab-ph{position:absolute;left:0;top:0;width:78%;margin:0;background:#fff;padding:12px 12px 40px;transform:rotate(-3.5deg);box-shadow:0 18px 40px -22px rgb(0 0 0/.4)}
+.ab-col .ab-ph img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.ab-col .tape{top:-12px}
+.ab-col .stk-svg{position:absolute}
+.ab-col .s1{right:2%;top:-14px;color:#2f9e86}
+.ab-col .s2{left:-18px;bottom:46px;color:#e07bb8}
+.ab-col .s3{right:8%;bottom:18px;color:#e8a04a}
+@media (max-width:860px){#about .about1{grid-template-columns:minmax(0,1fr)}.ab-col{height:370px;margin:18px auto 0;width:min(320px,86%)}}
 </style>
 </head>
 <body style="background:#ecebe7;color:#1a1918">
@@ -1290,9 +1307,9 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:0}
 </div></section>
 
 
-<section id="about" class="sec"><div class="wrap about about1">
+<section id="about" class="sec"><div class="wrap about about1"><div><h2 style="font-size:clamp(32px,4vw,48px);margin-bottom:20px">I design things people love to use.</h2><div class="ab-col"><span class="ab-note" aria-hidden="true"></span><figure class="ab-ph"><span class="tape" aria-hidden="true"></span><img src="img/me/me-cafe.webp" alt="Pat at a café, checking her phone" loading="lazy" decoding="async"></figure><svg class="stk-svg s1" width="46" viewBox="0 0 46 46" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M23 4c2 10 9 17 19 19-10 2-17 9-19 19-2-10-9-17-19-19 10-2 17-9 19-19Z"/></svg><svg class="stk-svg s2" width="44" viewBox="0 0 44 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M22 36S4 25 4 13a9 9 0 0 1 18-2 9 9 0 0 1 18 2c0 12-18 23-18 23Z"/></svg><svg class="stk-svg s3" width="54" viewBox="0 0 58 50" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M8 18h32v14a12 12 0 0 1-12 12h-8A12 12 0 0 1 8 32V18ZM40 22h4a6 6 0 0 1 0 12h-5M18 4c-3 4 3 6 0 10M28 4c-3 4 3 6 0 10"/></svg></div></div>
 <div>
-<h2 style="font-size:clamp(32px,4vw,48px);margin-bottom:20px">I design things people love to use.</h2>
+
 <p>I started working full-time at 17 while earning my degree in Computer Engineering. That early start shaped everything since: leading projects, partnering with product, marketing and engineering teams, and building design systems that scale.</p>
 <p>Today I lead design at WISE Digital Partners, where I coordinate our designers, shape strategy and scope, and build the AI-assisted workflows that let the team spend its time on decisions, not repetition.</p>
 <p>I've led a team of 8 designers. I run the team's design reviews and QA, set our design standards, and work directly with clients on scope and priorities.</p>
@@ -1656,7 +1673,7 @@ const SV=[["pink","web","Websites and landing pages","Award-winning client websi
 ["blue","app","Apps and digital products","Web apps, dashboards and complex workflows, from healthcare EHRs to recruiting tools.",["SaaS and web apps","Healthcare and EHR","Dashboards","Mobile apps","User flows"]],
 ["peach","aud","UX audits and research","Find out where users drop off before you redesign anything.",["UX audit","Competitor research","Journey mapping","A/B testing","Usability testing"]],
 ["mint","sys","Design systems and DesignOps","Systems and AI-assisted workflows that make a design team faster without lowering the bar.",["Design systems","AI-assisted workflows","Figma MCP","Design QA","Dev-ready handoff"]]];
-const svc=document.getElementById("svc");if(svc)svc.innerHTML=SV.map((s,i)=>`<article class="sv pc-${s[0]}"><span class="ic">${I[s[1]]}</span><span class="no">0${i+1}</span><h3>${s[2]}</h3><p>${s[3]}</p><div class="chips">${s[4].map(c=>`<span class="chip">${c}</span>`).join("")}</div></article>`).join("");
+const svc=document.getElementById("svc");if(svc)svc.innerHTML=SV.map((s,i)=>`<article class="sv pc-${s[0]}"><span class="ic">${I[s[1]]}</span><h3>${s[2]}</h3><p>${s[3]}</p><div class="chips">${s[4].map(c=>`<span class="chip">${c}</span>`).join("")}</div></article>`).join("");
 const EX=[["pink","Jun 2025 to now","WISE Digital Partners","Design Lead","Full-time contractor, US-based digital agency, remote",["Promoted to Design Lead six months after joining as Senior UI/UX Designer","Led a team of 8 designers: run design reviews and QA, set the team's design standards, and work directly with clients on scope and priorities","Overhauled the design team's process and structure, boosting team productivity by 40%","Leading WISE's shift to an AI-assisted design-to-production workflow: Figma MCP pipelines, a prompt repository, and agentic ClickUp and Notion integrations, cutting site builds from 12 to 16 weeks to 8","Built a scalable design system used across all client engagements, for faster turnaround and consistent quality","MYRES recognized at the Web Excellence Awards"]],
 ["peach","Jun 2022 to Jun 2026","ClientCare EHR","Product Designer, contract","Concurrent contract engagement, remote",["Individual contributor on a healthcare EHR platform for midwives and OB-GYNs","Ran discovery with clinical staff, defined the information architecture, designed every workflow and screen, and handed off to engineering with specs","Produced 150+ slides walking stakeholders through design decisions, tradeoffs, and the reasoning behind each solution"]],
 ["blue","Jun 2022 to Jun 2025","CoDev","Lead UI/UX Designer","Full-time, Philippines, remote",["Lead Designer for CoDev's Marketing division","Redesigned the UX of internal systems, fixing friction points to make workflows easier for employees company-wide","Built a unified design system for visual and functional consistency across all company projects","Led the corporate website's evolution: expanded content, modernized pages, and a full migration to WordPress"]],
