@@ -431,6 +431,97 @@ p{margin:0}
 .auto-foot{margin-top:24px;max-width:62ch;color:#5d5952;font-size:15px;line-height:1.65}
 .auto-foot a{color:#1a1918;font-weight:600}
 @media (max-width:820px){.auto-head{grid-template-columns:minmax(0,1fr)}}
+/* automation tabs */
+.auto-intros{display:grid}.auto-intro{grid-area:1/1}.auto-intro.tab-off{visibility:hidden}
+.auto-tabs{display:inline-flex;max-width:100%;gap:4px;margin-top:38px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--card);overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain}
+.auto-tabs::-webkit-scrollbar{display:none}
+.auto-tabs [role=tab]{flex:none;font:inherit;font-size:14px;font-weight:500;line-height:1;padding:10px 16px;border:0;border-radius:999px;background:none;color:var(--mute);cursor:pointer;white-space:nowrap;transition:background .25s,color .25s}
+.auto-tabs [role=tab][aria-selected=true]{background:var(--ink);color:var(--inv)}
+@media (hover:hover){.auto-tabs [role=tab][aria-selected=false]:hover{background:var(--bg);color:var(--ink)}}
+.auto-tabs [role=tab]:focus-visible{outline:2px solid #8b74e0;outline-offset:2px}
+.auto-panels{display:grid}.auto-panel{grid-area:1/1;min-width:0}
+.auto-panel:focus-visible{outline:2px solid #8b74e0;outline-offset:6px;border-radius:12px}
+.auto-panels.grow,.auto-intros.grow{overflow:hidden;transition:height .35s cubic-bezier(.4,0,.2,1)}
+.auto .in{animation:autoIn .35s ease both}
+@keyframes autoIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.auto-intro p+p{margin-top:12px}
+.auto-hl{display:grid;align-content:start}.auto-hl .auto-tabs{justify-self:start}
+.win .node.e1 b{padding-right:24px;white-space:nowrap}
+.auto-panel.tab-off{visibility:hidden}
+@media (max-width:760px){.auto-tabs{margin-top:30px}.auto-panel.tab-off{display:none}}
+@media (max-width:820px){.auto-intro.tab-off{display:none}}
+/* bigger diagram text, both tabs (layouts unchanged) */
+.win .lbl{font-size:13px}
+.win .node b{font-size:15px}
+.win .sk small{font-size:10.5px}
+.win .wfw{font-size:11.5px}
+.win .appr{font-size:11px}
+.win .okk{font-size:12px}
+.win .chk{font-size:13.5px}
+.win .n6 p{font-size:14px}.win .n6 p small{font-size:12px}
+.win .rules h3{font-size:16px}.win .rules ul{font-size:15px}
+/* tool tags: purple is for AI actions and connectors */
+.win .fm{top:13px;right:14px;font:600 11px/1 Geist,system-ui,sans-serif;color:#2f1a7a;background:#f2eeff;border:1px solid #ddd3ff;border-radius:99px;padding:4px 8px}
+/* MCP pills light up while Claude works in that tool */
+.win .fm{transition:background .3s,color .3s,border-color .3s}
+.win .node.on:not(.ok) .fm{background:#8b74e0;border-color:#8b74e0;color:#fff}
+.win .fm.fs{position:static;align-self:flex-start}.win .e7{gap:8px}.win .e7 .chk{gap:7px}
+.win .rules.r2{left:30px;top:266px;width:330px}
+@media (max-width:760px){.win .e3 .fm{position:static;align-self:flex-start;margin:-2px 0 2px}}
+/* agency vs enterprise */
+.auto-vs{margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
+.auto-vs h3{font-size:clamp(20px,2vw,24px);margin:0 0 14px;color:#1a1918}
+.vs-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.vs-card{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:20px 22px 22px;display:grid;align-content:start;gap:8px;transition:border-color .25s}
+.vs-card.on{border-color:var(--ink)}
+.vs-k{font:500 12px/1 "Geist Mono",ui-monospace,monospace;color:#5d5952}
+.vs-card b{font-size:19px;font-weight:600;letter-spacing:-.01em}
+.vs-card p{font-size:15px;line-height:1.55;color:#5d5952}
+.vs-card .vs-m{margin-top:4px;padding-top:12px;border-top:1px dashed var(--line);color:#3d3a35}
+.vs-card .vs-m strong{font-weight:600;color:#0f4d33;margin-right:4px}
+.auto-vs .vs-end{margin-top:18px;font-size:16px;color:#1a1918}.auto-vs .vs-end em{font-style:italic}
+@media (max-width:760px){.vs-cards{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.auto .in{animation:none}.auto-panels.grow,.auto-intros.grow{transition:none}}
+/* enterprise diagram (same grammar as the agency one) */
+.win .pl{align-self:flex-start;font:500 10px/1 "Geist Mono",monospace;letter-spacing:.04em;color:#5e5a54;background:#f1eee8;border-radius:99px;padding:5px 9px}
+.win .ds{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:9px;border-top:1px dashed #e2ded6}.win .ds .aa{font-size:16px}.win .ds .dots{margin-top:0}
+.win .frm{display:grid;gap:9px;margin-top:6px}
+.win .frm span{display:grid;gap:5px;opacity:.25;transition:opacity .3s}.win .frm span.y{opacity:1}
+.win .frm em{font:normal 10px/1 "Geist Mono",monospace;color:#5b3fc4}
+.win .frm i{display:block;height:5px;border-radius:3px;background:#ebe7e0}
+.win .skills.s6{grid-template-columns:repeat(3,1fr)}.win .s6 .sk{height:81px}
+.win .hero.gr{background:#d8d4cd}.win .hero.gr::after{background:#ebe7e0}
+.win .nowtag{position:absolute;left:3px;top:3px;font:600 9px/1 "Geist Mono",monospace;color:#663d00;background:#ffebcc;border-radius:99px;padding:3px 6px}
+.win .cpts{flex-wrap:nowrap;align-content:stretch;align-items:stretch}.win .cpts i{flex:1;background:#fff;border:1px solid #e2ded6;border-top:8px solid var(--c);border-radius:3px}
+.win .hot{position:absolute;left:56%;top:26px;width:12px;height:12px;border-radius:50%;background:rgb(139 116 224 / .4);box-shadow:0 0 0 4px rgb(139 116 224 / .18)}
+.win .snav{flex-wrap:nowrap;align-content:stretch;align-items:stretch}
+.win .snav .side{width:32%;display:flex;flex-direction:column;gap:4px;background:#fff;border:1px solid #e2ded6;border-radius:2px;padding:4px}.win .snav .side i{height:3px;background:#d8d4cd;border-radius:2px}.win .snav .side i:nth-child(2){background:#2f1a7a}
+.win .snav .mainb{flex:1;background:#fdcef2;border-radius:2px}
+.win .sw,.win .pn{align-content:center;align-items:center;justify-content:center}
+.win .seg{display:flex;border:1.5px solid #2f1a7a;border-radius:99px;overflow:hidden;background:#fff}
+.win .seg i{font:600 9px/1 "Geist Mono",monospace;font-style:normal;padding:4px 7px;color:#2f1a7a}.win .seg i.a{background:#2f1a7a;color:#fff}
+.win .pn{flex-wrap:nowrap;gap:6px}.win .pn>span:not(.pdot){width:18px;height:18px;border-radius:50%;border:1.5px solid #2f1a7a;display:grid;place-items:center;font:600 11px/1 Geist,sans-serif;color:#2f1a7a;background:#fff}
+.win .pdot{display:flex;gap:3px}.win .pdot i{width:5px;height:5px;border-radius:50%;background:#d8d4cd}.win .pdot i.a{width:12px;border-radius:3px;background:#2f1a7a}
+.win .pick{display:flex;gap:6px;height:62px;opacity:.15;transition:opacity .4s}
+.win .pick i{flex:1;background:#f7f5f1;border-radius:4px;border-top:9px solid var(--c);transition:transform .35s,box-shadow .35s,opacity .35s}
+.win .e4.on .pick{opacity:1}.win .e4.ok .pick i{opacity:.4}.win .e4.ok .pick i.w{opacity:1;transform:translateY(-4px);box-shadow:0 0 0 2px #8b74e0}
+.win .who{font:10.5px/1.3 "Geist Mono",monospace;color:#5e5a54}
+.win .e4.ok .okk,.win .e6.ok .okk{opacity:1}.win .e6.on .gate{opacity:1}
+.win .st4{display:grid;gap:8px;font-size:12.5px;margin-top:2px}
+.win .st4 span{display:flex;gap:8px;align-items:center;color:#3d3a35;opacity:.3;transition:opacity .3s}.win .st4 span.y{opacity:1}
+.win .st4 i{width:14px;height:14px;flex:none;border-radius:3px;box-sizing:border-box}
+.win .st4 .s-e{border:1.5px dashed #bdb7ac}
+.win .st4 .s-l{border-radius:50%;border:2px solid #ece8e1;border-top-color:#8b74e0}
+.win .st4 .s-x{border-radius:50%;background:#fdcef2;border:1.5px solid #62044c}
+.win .st4 .s-c{height:6px;background:repeating-linear-gradient(90deg,#bdb7ac 0 3px,transparent 3px 5px)}
+.win .e8 .specd{display:flex;gap:8px;height:56px;flex:none;opacity:.15;transition:opacity .5s}
+.win .doc{flex:1;background:#f7f5f1;border-radius:4px;padding:7px;display:flex;flex-direction:column;gap:5px}.win .doc i{height:4px;border-radius:2px;background:#d8d4cd}.win .doc i:first-child{width:55%;background:#2f1a7a}
+.win .doc em{margin-top:auto;font:600 8.5px/1 "Geist Mono",monospace;font-style:normal;color:#0f4d33}
+.win .flw{width:58px;display:flex;flex-direction:column;justify-content:center;gap:4px}.win .flw i{height:14px;border:1.5px solid #2f1a7a;border-radius:3px;background:#fff}.win .flw i:nth-child(2){background:#fdcef2;margin-left:10px}
+.win .e8 p{margin:0;font-size:13px;line-height:1.3;opacity:.15;transition:opacity .5s}.win .e8 p small{display:block;color:#5e5a54;font-size:11px;margin-top:3px}
+.win .e8.ok .specd,.win .e8.ok p{opacity:1}
+
+
 /* ---- services */
 .svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:36px}
 .sv{position:relative;background:var(--pop-s);border-radius:22px;padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;gap:12px}
@@ -767,7 +858,7 @@ a.mw:hover{transform:rotate(0) translateY(-4px)}
 /* automation: vertical flow on phones */
 @media (max-width:760px){
 .figscroll{overflow:visible;margin-top:28px}
-#figsize{width:auto!important;height:auto!important}
+.auto .figsize{width:auto!important;height:auto!important}
 .figsize .win{position:relative;transform:none;width:100%}
 .win-bar .mono{display:none}
 .win .canvas{height:auto;display:flex;flex-direction:column;padding:22px 16px 26px}
@@ -782,6 +873,7 @@ a.mw:hover{transform:rotate(0) translateY(-4px)}
 .win .arr::after,.win .arr.l::after,.win .arr.v::after{right:auto;left:-5px;top:auto;bottom:-1px;border:6px solid transparent;border-top:9px solid #d8d4cd;border-bottom:0}
 .win .arr.on::after,.win .arr.l.on::after,.win .arr.v.on::after{border-color:transparent;border-top-color:#8b74e0}
 .win .rules{width:auto!important;margin-top:26px;transform:rotate(-1deg)}
+.win .e3{padding-bottom:26px}.win .e4,.win .e5,.win .e6,.win .e7,.win .e8{min-height:0}.win .e4 .pick{height:70px}.win .e8 .specd{height:80px}
 }
 .n-hello .hello-tags{max-width:58%;position:relative;z-index:1}
 .paper .inf{font:500 19px/0.7 Geist,system-ui,sans-serif;position:relative;top:3px}
@@ -1094,10 +1186,17 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:0}
 
 <section id="automation" class="auto"><div class="wrap">
 <div class="auto-head">
-<h2>An automation I built and run every week</h2>
-<p>At WISE, Claude turns an approved homepage and a copy doc into full design mockups through Figma MCP. It stops at a human gate every time, and nothing ships until a designer approves it.</p>
+<div class="auto-hl"><h2>AI that works inside my design tools</h2>
+<div class="auto-tabs" role="tablist" aria-label="How I use Claude at work">
+<button type="button" role="tab" id="at-agency" aria-selected="true" aria-controls="ap-agency" tabindex="0">agency · WISE</button>
+<button type="button" role="tab" id="at-ent" aria-selected="false" aria-controls="ap-ent" tabindex="-1">enterprise · healthcare SaaS</button>
 </div>
-<div class="figscroll"><div class="figsize" id="figsize"><div class="win" id="flow" aria-label="Animated diagram: a ClickUp brief and a Google Docs copy doc feed Claude, which runs eight Figma skills in order, then a designer reviews and a handoff checklist is ticked before the mockups are ready for dev." role="img">
+</div>
+<div class="auto-intros"><p class="auto-intro" id="ai-agency">At WISE, Claude turns an approved homepage and copy document into complete design mockups through Figma MCP. It follows our design system, builds responsive layouts, and prepares consistent developer handoffs. Every output goes through designer QA before delivery.</p><p class="auto-intro tab-off" id="ai-ent">Enterprise healthcare products rarely come with tidy requirements. I use Claude with Jira and Figma MCP to explore concepts, create prototypes, and prepare developer-ready specs. It can interact with my design tools, while I retain control over design decisions, approvals, and anything written back to Jira.</p></div>
+</div>
+<div class="auto-panels">
+<div class="auto-panel" role="tabpanel" id="ap-agency" aria-labelledby="at-agency" aria-describedby="ai-agency" tabindex="0">
+<div class="figscroll"><div class="figsize"><div class="win" aria-label="Animated diagram: a ClickUp brief and a Google Docs copy doc feed Claude, which runs eight Figma skills in order, then a designer reviews and a handoff checklist is ticked before the mockups are ready for dev." role="img">
 <div class="win-bar"><i></i><i></i><i></i><b>WISE / Homepage to full mockups</b><span class="av"><em>C</em><em>P</em></span></div>
 <div class="canvas">
 <div class="lbl" style="left:30px;top:56px">ClickUp / Brief</div>
@@ -1107,7 +1206,7 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:0}
 <div class="node n2" style="left:300px;top:80px;width:208px;height:156px"><b>Copy doc</b><small class="wfw">word for word</small><span class="ln" style="width:85%"></span><span class="ln" style="width:75%"></span><span class="ln" style="width:85%"></span><span class="ln" style="width:60%"></span><span class="ln" style="width:80%"></span><span class="ln" style="width:70%"></span><span class="tick">✓</span></div>
 <div class="arr a2" style="left:510px;top:156px;width:58px"></div>
 <div class="lbl" style="left:570px;top:56px">Figma / Full Design Mockups</div>
-<div class="node n3" style="left:570px;top:80px;width:372px;height:258px"><b>8 skills, in order</b><small class="fm">Figma MCP</small>
+<div class="node n3" style="left:570px;top:80px;width:372px;height:258px"><b>8 design deliverables</b><small class="fm">Figma MCP</small>
 <div class="skills">
 <div class="sk" data-i="0"><div class="mini"><span class="aa">Aa</span><span class="ln" style="width:40%;margin-left:auto"></span><span class="dotrow"><i style="background:#2f1a7a"></i><i style="background:#ffc98a"></i><i style="background:#eee"></i><i style="background:#111"></i></span></div><small>Brand, type</small></div>
 <div class="sk" data-i="1"><div class="mini dash"><span class="pillm"></span><span class="pillm o"></span><span class="blk" style="background:#ffc98a"></span><span class="blk" style="background:#2f1a7a"></span></div><small>Components</small></div>
@@ -1118,8 +1217,8 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:0}
 <div class="sk" data-i="6"><div class="mini img"><span class="sun"></span><span class="mtn"></span><span class="row2b"><i></i><i></i></span></div><small>Images</small></div>
 <div class="sk" data-i="7"><div class="mini hd"></div><small>Handoff</small></div>
 </div>
-<div class="prog"><i id="prog"></i></div>
-<div class="cur" id="cur"><svg width="18" height="20" viewBox="0 0 18 20"><path d="M2 1l13 9-6 1.2L12 18l-2.4 1-3-6.6L2 16z" fill="#fff" stroke="#111" stroke-width="1.3"/></svg><span>Claude</span></div>
+<div class="prog"><i></i></div>
+<div class="cur"><svg width="18" height="20" viewBox="0 0 18 20"><path d="M2 1l13 9-6 1.2L12 18l-2.4 1-3-6.6L2 16z" fill="#fff" stroke="#111" stroke-width="1.3"/></svg><span>Claude</span></div>
 </div>
 <div class="arr a3" style="left:944px;top:156px;width:46px"></div>
 <div class="lbl" style="left:992px;top:56px">Human gate / Designer QA</div>
@@ -1133,6 +1232,55 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:0}
 <div class="rules"><h3>Rules Claude follows</h3><ul><li>Copy used word for word, nothing invented</li><li>Auto-layout, never spacer frames</li><li>Text styles set up first</li><li>Contact drawer from our own kit</li></ul></div>
 </div></div></div>
 </div><p class="auto-foot">Built from the team's real rules: copy used word for word, auto-layout instead of spacer frames, text styles first, and our existing contact drawer component. <a href="#wise-ai-workflow">Read the case study</a></p>
+</div>
+<div class="auto-panel tab-off" role="tabpanel" id="ap-ent" aria-labelledby="at-ent" aria-describedby="ai-ent" tabindex="0" inert>
+<div class="figscroll"><div class="figsize"><div class="win ent" aria-label="Animated diagram: a Jira ticket and the existing Figma design system feed Claude, which frames the problem and helps explore concepts as clickable prototypes. Stakeholders pick a concept, Claude helps polish every state, a designer approves it, and a Jira handoff check is ticked before the spec is ready for dev." role="img">
+<div class="win-bar"><i></i><i></i><i></i><b>Enterprise / Ticket to spec</b><span class="av"><em>C</em><em>P</em></span></div>
+<div class="canvas">
+<div class="lbl" style="left:30px;top:56px">Jira + Figma / Inputs</div>
+<div class="node e1" style="left:30px;top:80px;width:228px;height:156px"><b>Ticket + design system</b><span class="pl">user story</span><span class="ln" style="width:82%"></span><span class="ln" style="width:64%"></span><span class="ds"><span class="aa">Aa</span><span class="dots"><i style="background:#2f1a7a"></i><i style="background:#fdcef2"></i><i style="background:#cdefe0"></i><i style="background:#ffc98a"></i></span></span><span class="tick">✓</span></div>
+<div class="arr a1" style="left:260px;top:156px;width:38px"></div>
+<div class="lbl" style="left:300px;top:56px">Claude / Read and frame</div>
+<div class="node e2" style="left:300px;top:80px;width:208px;height:156px"><b>Framing</b><small class="fm">Atlassian MCP</small><div class="frm"><span><em>problem</em><i style="width:78%"></i></span><span><em>constraints</em><i style="width:60%"></i></span><span><em>what it is now</em><i style="width:68%"></i></span></div></div>
+<div class="arr a2" style="left:510px;top:156px;width:58px"></div>
+<div class="lbl" style="left:570px;top:56px">Claude / Concepts</div>
+<div class="node e3" style="left:570px;top:80px;width:372px;height:236px"><b>Explore, then prototype</b><small class="fm">Figma MCP + prototypes</small>
+<div class="skills s6">
+<div class="sk" data-i="0"><div class="mini"><span class="hero gr"></span><span class="row3"><i></i><i></i><i></i></span><span class="nowtag">now</span></div><small>Baseline</small></div>
+<div class="sk" data-i="1"><div class="mini cpts"><i style="--c:#2f1a7a"></i><i style="--c:#fdcef2"></i><i style="--c:#8fd3b4"></i></div><small>2–4 concepts</small></div>
+<div class="sk" data-i="2"><div class="mini proto"><span class="hero"></span><span class="row3"><i></i><i></i><i></i></span><span class="hot"></span></div><small>Prototype</small></div>
+<div class="sk" data-i="3"><div class="mini snav"><span class="side"><i></i><i></i><i></i><i></i></span><span class="mainb"></span></div><small>Step notes</small></div>
+<div class="sk" data-i="4"><div class="mini sw"><span class="seg"><i class="a">A</i><i>B</i><i>C</i></span></div><small>Switcher</small></div>
+<div class="sk" data-i="5"><div class="mini pn"><span>‹</span><span class="pdot"><i></i><i class="a"></i><i></i></span><span>›</span></div><small>Prev / next</small></div>
+</div>
+<div class="prog"><i></i></div>
+<div class="cur"><svg width="18" height="20" viewBox="0 0 18 20"><path d="M2 1l13 9-6 1.2L12 18l-2.4 1-3-6.6L2 16z" fill="#fff" stroke="#111" stroke-width="1.3"/></svg><span>Claude</span></div>
+</div>
+<div class="arr a3" style="left:944px;top:156px;width:46px"></div>
+<div class="lbl" style="left:992px;top:56px">Human gate / Stakeholder pick</div>
+<div class="node e4" style="left:992px;top:80px;width:176px;height:156px"><div class="pick"><i style="--c:#2f1a7a"></i><i class="w" style="--c:#fdcef2"></i><i style="--c:#8fd3b4"></i></div><small class="who">product + clinical review</small><span class="okk">Concept chosen</span></div>
+<div class="arr v a4" style="left:1078px;top:238px;height:108px"></div>
+<div class="lbl" style="left:992px;top:330px">Claude / Polish</div>
+<div class="node e5" style="left:992px;top:352px;width:176px;height:156px"><b>States</b><small class="fm">Figma MCP</small><div class="st4"><span><i class="s-e"></i>Empty</span><span><i class="s-l"></i>Loading</span><span><i class="s-x"></i>Error</span><span><i class="s-c"></i>Edge cases</span></div></div>
+<div class="arr l a5" style="left:958px;top:428px;width:32px"></div>
+<div class="lbl" style="left:806px;top:330px">Human gate / Designer QA</div>
+<div class="node e6" style="left:806px;top:352px;width:150px;height:156px"><div class="gate"><span class="gh"><i></i><i></i></span><span class="row3 lt"><i></i><i></i><i></i></span></div><span class="okk">Approved by a designer</span></div>
+<div class="arr l a6" style="left:778px;top:428px;width:26px"></div>
+<div class="lbl" style="left:596px;top:330px">Jira / Handoff check</div>
+<div class="node e7" style="left:596px;top:352px;width:180px;height:156px"><small class="fm fs">Atlassian MCP</small><div class="chk"><span>Spec on the ticket</span><span>Designs attached</span><span>Flows carry specs</span><span>Design delivered</span></div></div>
+<div class="arr l a7" style="left:570px;top:428px;width:24px"></div>
+<div class="lbl" style="left:372px;top:330px">Output / Ready for dev</div>
+<div class="node e8" style="left:372px;top:352px;width:196px;height:156px"><div class="specd"><span class="doc"><i></i><i></i><i></i><i></i><em>given/when/then</em></span><span class="flw"><i></i><i></i><i></i></span></div><p><b>Buildable spec<br>+ Figma flows</b><small>story, scope, states, criteria</small></p></div>
+<div class="rules r2"><h3>The guardrails</h3><ul><li>Existing design system first. No invented components.</li><li>Human approval before Jira writes or final design decisions.</li><li>Developer-ready specs with states and edge cases.</li></ul></div>
+</div></div></div>
+</div>
+</div>
+</div>
+<div class="auto-vs">
+<h3>Same AI, different job.</h3>
+<div class="vs-cards"><div class="vs-card on" data-t="0"><span class="vs-k">Agency</span><b>Production at scale</b><p>Approved inputs → repeatable builds → speed and brand fidelity</p><p class="vs-m"><strong>8 weeks</strong> per site build · Previously 12–16 weeks</p></div><div class="vs-card" data-t="1"><span class="vs-k">Enterprise</span><b>Problem-solving at depth</b><p>Ambiguous tickets → exploration → precise, buildable specs</p></div></div>
+<p class="vs-end"><em>At the agency, Claude helps me produce. On the enterprise product, it helps me think.</em></p>
+</div>
 </div></section>
 
 <section id="help" class="sec"><div class="wrap">
@@ -1529,28 +1677,65 @@ const TS=[["blue","WD","WISE Digital Partners","Company spotlight","Great design
 const card=(t,dup)=>`<article class="stamp pc-${t[0]}"${dup?' aria-hidden="true"':''} data-open="false"><a class="lnk" href="${t[7]}" ${dup?'tabindex="-1"':''} aria-label="Open on LinkedIn">↗</a><span class="avt">${t[1]}</span><h3>${t[2]}</h3><span class="who">${t[3]}</span><q>${t[4]}</q>${t[4].length>330?`<button class="rm" type="button" ${dup?'tabindex="-1"':''}>Read more</button>`:""}<span class="src">${t[5]}<br>${t[6]}</span></article>`;
 const tr=document.getElementById("track");if(tr){tr.innerHTML=TS.map(t=>card(t,0)).join("")+TS.map(t=>card(t,1)).join("");
 tr.addEventListener("click",ev=>{const b=ev.target.closest(".rm");if(!b)return;const c=b.closest(".stamp"),o=c.dataset.open!=="true";c.dataset.open=o;b.textContent=o?"Show less":"Read more"})}
-/* automation loop, 16s */
-const F=document.getElementById("flow");if(!F)return;const FS=document.getElementById("figsize"),fit=()=>{const PE=FS.parentElement,cs=getComputedStyle(PE),w=PE.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),sc=Math.max(.62,Math.min(1,w/1200));F.style.setProperty("--s",sc);FS.style.width=1200*sc+"px";FS.style.height=F.offsetHeight*sc+"px"};fit();addEventListener("resize",fit);const q=s=>F.querySelector(s),qa=s=>[...F.querySelectorAll(s)];
-const sk=qa(".sk"),cur=document.getElementById("cur"),pg=document.getElementById("prog"),ck=qa(".chk span");
+/* automation diagrams: one engine, a timeline per tab */
+const AUTO=document.getElementById("automation");if(!AUTO)return;
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const mkFlow=(F,cfg)=>{const FS=F.parentElement,q=s=>F.querySelector(s),qa=s=>[...F.querySelectorAll(s)];
+const fit=()=>{const PE=FS.parentElement,cs=getComputedStyle(PE),w=PE.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);if(!w)return;const sc=Math.max(.62,Math.min(1,w/1200));F.style.setProperty("--s",sc);FS.style.width=1200*sc+"px";FS.style.height=F.offsetHeight*sc+"px"};
+const sk=qa(".sk"),cur=q(".cur"),pg=q(".prog i"),host=q(cfg.host);
 const reset=()=>{qa(".on,.ok,.done,.now,.y").forEach(e=>e.classList.remove("on","ok","done","now","y"));pg.style.width="0";cur.style.opacity=0};
-const final=()=>{reset();qa(".node,.arr").forEach(e=>e.classList.add("on"));qa(".node").forEach(e=>e.classList.add("ok"));sk.forEach(e=>e.classList.add("done"));ck.forEach(e=>e.classList.add("y"));pg.style.width="100%"};
-if(matchMedia("(prefers-reduced-motion: reduce)").matches){final();return}
-const moveTo=i=>{const n=q(".n3"),t=sk[i],r=n.getBoundingClientRect(),a=t.getBoundingClientRect(),s=r.width/n.offsetWidth||1;cur.style.transform=`translate(${(a.left-r.left)/s+a.width/s*.55}px,${(a.top-r.top)/s+a.height/s*.45}px)`};
-let timers=[];const at=(ms,f)=>timers.push(setTimeout(f,ms));
-const run=()=>{timers.forEach(clearTimeout);timers=[];reset();
-at(400,()=>q(".n1").classList.add("on","ok"));
-at(1100,()=>{q(".a1").classList.add("on");q(".n2").classList.add("on")});
-at(1600,()=>q(".n2").classList.add("ok"));
-at(2200,()=>{q(".a2").classList.add("on");q(".n3").classList.add("on");cur.style.opacity=1;moveTo(0)});
-sk.forEach((e,i)=>at(2700+i*800,()=>{sk.forEach(x=>x.classList.remove("now"));e.classList.add("now","done");moveTo(i);pg.style.width=((i+1)/8*100)+"%"}));
-at(9300,()=>{sk.forEach(x=>x.classList.remove("now"));q(".n3").classList.add("ok");cur.style.opacity=0;q(".a3").classList.add("on");q(".n4").classList.add("on")});
-at(10100,()=>q(".n4").classList.add("ok"));
-at(10600,()=>{q(".a4").classList.add("on");q(".n5").classList.add("on")});
-ck.forEach((e,i)=>at(11000+i*450,()=>e.classList.add("y")));
-at(13000,()=>{q(".n5").classList.add("ok");q(".a5").classList.add("on");q(".n6").classList.add("on")});
-at(13500,()=>q(".n6").classList.add("ok"));
-at(16000,run)};
-let started=false;new IntersectionObserver(e=>{if(e[0].isIntersecting&&!started){started=true;run()}},{threshold:.25}).observe(F);
+const final=()=>{reset();qa(".node,.arr").forEach(e=>e.classList.add("on"));qa(".node").forEach(e=>e.classList.add("ok"));sk.forEach(e=>e.classList.add("done"));qa(cfg.ticks).forEach(e=>e.classList.add("y"));pg.style.width="100%"};
+const moveTo=i=>{const t=sk[i],r=host.getBoundingClientRect(),a=t.getBoundingClientRect(),s=r.width/host.offsetWidth||1;cur.style.transform=`translate(${(a.left-r.left)/s+a.width/s*.55}px,${(a.top-r.top)/s+a.height/s*.45}px)`};
+const step=i=>{sk.forEach(x=>x.classList.remove("now"));sk[i].classList.add("now","done");moveTo(i);pg.style.width=((i+1)/sk.length*100)+"%"};
+let timers=[],vis=false,act=!!cfg.active,running=false;const at=(ms,f)=>timers.push(setTimeout(f,ms));
+const run=()=>{timers.forEach(clearTimeout);timers=[];reset();cfg.plan(at,{q,qa,sk,cur,step});at(cfg.loop,run)};
+const start=()=>{if(running)return;running=true;if(RM){final();return}run()};
+const stop=()=>{running=false;timers.forEach(clearTimeout);timers=[]};
+fit();addEventListener("resize",fit);
+new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&act)start()},{threshold:.25}).observe(F);
+return{fit,set:on=>{act=on;if(!on){stop();return}fit();if(vis)start()}}};
+const add=(q,s,...c)=>q(s).classList.add(...c);
+const PLANS=[
+/* agency, 16s: unchanged timing */
+{host:".n3",ticks:".chk span",loop:16000,active:1,plan:(at,{q,qa,sk,cur,step})=>{
+at(400,()=>add(q,".n1","on","ok"));
+at(1100,()=>{add(q,".a1","on");add(q,".n2","on")});
+at(1600,()=>add(q,".n2","ok"));
+at(2200,()=>{add(q,".a2","on");add(q,".n3","on");cur.style.opacity=1;step(0)});
+sk.forEach((e,i)=>at(2700+i*800,()=>step(i)));
+at(9300,()=>{sk.forEach(x=>x.classList.remove("now"));add(q,".n3","ok");cur.style.opacity=0;add(q,".a3","on");add(q,".n4","on")});
+at(10100,()=>add(q,".n4","ok"));
+at(10600,()=>{add(q,".a4","on");add(q,".n5","on")});
+qa(".chk span").forEach((e,i)=>at(11000+i*450,()=>e.classList.add("y")));
+at(13000,()=>{add(q,".n5","ok");add(q,".a5","on");add(q,".n6","on")});
+at(13500,()=>add(q,".n6","ok"))}},
+/* enterprise, 18.5s */
+{host:".e3",ticks:".frm span,.st4 span,.chk span",loop:18500,plan:(at,{q,qa,sk,cur,step})=>{
+at(400,()=>add(q,".e1","on","ok"));
+at(1100,()=>{add(q,".a1","on");add(q,".e2","on");});
+qa(".frm span").forEach((e,i)=>at(1400+i*350,()=>e.classList.add("y")));
+at(2600,()=>{add(q,".e2","ok");});
+at(3100,()=>{add(q,".a2","on");add(q,".e3","on");cur.style.opacity=1;step(0)});
+sk.forEach((e,i)=>at(3600+i*800,()=>step(i)));
+at(8400,()=>{sk.forEach(x=>x.classList.remove("now"));add(q,".e3","ok");cur.style.opacity=0;add(q,".a3","on");add(q,".e4","on")});
+at(9300,()=>add(q,".e4","ok"));
+at(9800,()=>{add(q,".a4","on");add(q,".e5","on");});
+qa(".st4 span").forEach((e,i)=>at(10200+i*400,()=>e.classList.add("y")));
+at(11800,()=>{add(q,".e5","ok");add(q,".a5","on");add(q,".e6","on")});
+at(12600,()=>add(q,".e6","ok"));
+at(13100,()=>{add(q,".a6","on");add(q,".e7","on");});
+qa(".chk span").forEach((e,i)=>at(13500+i*450,()=>e.classList.add("y")));
+at(15300,()=>{add(q,".e7","ok");add(q,".a7","on");add(q,".e8","on")});
+at(15800,()=>add(q,".e8","ok"))}}];
+const tabs=[...AUTO.querySelectorAll("[role=tab]")],panels=tabs.map(t=>document.getElementById(t.getAttribute("aria-controls"))),intros=[...AUTO.querySelectorAll(".auto-intro")],vs=[...AUTO.querySelectorAll(".auto-vs [data-t]")],boxes=[AUTO.querySelector(".auto-intros"),AUTO.querySelector(".auto-panels")];
+const flows=panels.map((p,i)=>mkFlow(p.querySelector(".win"),PLANS[i]));
+const select=(i,focus)=>{if(tabs[i].getAttribute("aria-selected")==="true"){if(focus)tabs[i].focus();return}
+const h0=boxes.map(b=>b.offsetHeight);
+tabs.forEach((t,j)=>{const on=j===i;t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;panels[j].classList.toggle("tab-off",!on);panels[j].inert=!on;intros[j].classList.toggle("tab-off",!on);vs[j].classList.toggle("on",on);if(on&&!RM){[panels[j],intros[j]].forEach(e=>{e.classList.remove("in");void e.offsetWidth;e.classList.add("in")})}});
+flows.forEach((f,j)=>f.set(j===i));
+if(focus)tabs[i].focus();
+boxes.forEach((box,k)=>{const h1=box.offsetHeight;if(RM||h0[k]===h1)return;clearTimeout(box._t);box.style.height=h0[k]+"px";box.classList.add("grow");void box.offsetHeight;box.style.height=h1+"px";box._t=setTimeout(()=>{box.style.height="";box.classList.remove("grow")},380)})};
+tabs.forEach((t,i)=>{t.addEventListener("click",()=>select(i));t.addEventListener("keydown",e=>{const n=tabs.length,k={ArrowRight:i+1,ArrowLeft:i-1,Home:0,End:n-1}[e.key];if(k===undefined)return;e.preventDefault();select((k+n)%n,true)})});
 })();
 
 /* split-flap board */
