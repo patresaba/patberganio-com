@@ -1146,6 +1146,7 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:0}
 .ab-col .s3{right:8%;bottom:18px;color:#e8a04a}
 @media (max-width:860px){#about .about1{grid-template-columns:minmax(0,1fr)}.ab-col{height:370px;margin:18px auto 0;width:min(320px,86%)}}
 
+@media (max-width:420px){.auto-tabs [role=tab]{font-size:12.5px;padding:9px 11px}}
 /* agency build workflow diagram */
 .fig:has(.awf){background:none;padding:0}
 .awf{width:100%;border-radius:16px;background:#fff;border:1px solid #e2ded6;box-shadow:0 30px 60px -40px rgb(40 30 20 / .35);overflow:hidden;color:var(--ink);font-size:14px;line-height:1.35}
@@ -1243,16 +1244,16 @@ h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:0}
 <div class="auto-head">
 <div class="auto-hl"><h2>AI that works inside my design tools</h2>
 <div class="auto-tabs" role="tablist" aria-label="How I use Claude at work">
-<button type="button" role="tab" id="at-agency" aria-selected="true" aria-controls="ap-agency" tabindex="0">agency · WISE</button>
+<button type="button" role="tab" id="at-agency" aria-selected="true" aria-controls="ap-agency" tabindex="0">agency · websites</button>
 <button type="button" role="tab" id="at-ent" aria-selected="false" aria-controls="ap-ent" tabindex="-1">enterprise · healthcare SaaS</button>
 </div>
 </div>
-<div class="auto-intros"><p class="auto-intro" id="ai-agency">At WISE, Claude turns an approved homepage and copy document into complete design mockups through Figma MCP. It follows our design system, builds responsive layouts, and prepares consistent developer handoffs. Every output goes through designer QA before delivery.</p><p class="auto-intro tab-off" id="ai-ent">Enterprise healthcare products rarely come with tidy requirements. I use Claude with Jira and Figma MCP to explore concepts, create prototypes, and prepare developer-ready specs. It can interact with my design tools, while I retain control over design decisions, approvals, and anything written back to Jira.</p></div>
+<div class="auto-intros"><p class="auto-intro" id="ai-agency">At the agency, Claude turns an approved homepage and copy document into complete design mockups through Figma MCP. It follows our design system, builds responsive layouts, and prepares consistent developer handoffs. Every output goes through designer QA before delivery.</p><p class="auto-intro tab-off" id="ai-ent">Enterprise healthcare products rarely come with tidy requirements. I use Claude with Jira and Figma MCP to explore concepts, create prototypes, and prepare developer-ready specs. It can interact with my design tools, while I retain control over design decisions, approvals, and anything written back to Jira.</p></div>
 </div>
 <div class="auto-panels">
 <div class="auto-panel" role="tabpanel" id="ap-agency" aria-labelledby="at-agency" aria-describedby="ai-agency" tabindex="0">
 <div class="figscroll"><div class="figsize"><div class="win" aria-label="Animated diagram: a ClickUp brief and a Google Docs copy doc feed Claude, which runs eight Figma skills in order, then a designer reviews and a handoff checklist is ticked before the mockups are ready for dev." role="img">
-<div class="win-bar"><i></i><i></i><i></i><b>WISE / Homepage to full mockups</b><span class="av"><em>C</em><em>P</em></span></div>
+<div class="win-bar"><i></i><i></i><i></i><b>Agency / Homepage to full mockups</b><span class="av"><em>C</em><em>P</em></span></div>
 <div class="canvas">
 <div class="lbl" style="left:30px;top:56px">ClickUp / Brief</div>
 <div class="node n1" style="left:30px;top:80px;width:208px;height:156px"><b>Homepage approved</b><span class="appr">APPROVED</span><span class="ln" style="width:80%"></span><span class="ln" style="width:65%"></span><span class="ln" style="width:72%"></span><span class="dots"><i style="background:#ff7a59"></i><i style="background:#ff7eb6"></i><i style="background:#c8cf7a"></i></span><span class="tick">✓</span></div>
