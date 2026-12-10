@@ -152,11 +152,11 @@ def page(title, desc, cur, main, toc=None, path="/"):
 <link rel="stylesheet" href="/style.css"></head>
 <body>
 <header class="top"><a class="brand" href="/">{LOGO}<span>Handoff Kit</span><em>{VERSION}</em></a>
-<nav class="top-nav"><a href="/#skills">Skills</a><a href="/install/">Install</a><a href="/handoff-kit.zip" download>Download</a><a class="by" href="{PORTFOLIO}">By Pat Berganio</a></nav>
+<nav class="top-nav"><a href="/#skills">Skills</a><a href="/install/">Install</a><a href="/handoff-kit.zip" download>Download</a><a href="https://github.com/patresaba/handoff-kit">GitHub</a><a class="by" href="{PORTFOLIO}">By Pat Berganio</a></nav>
 <details class="mnav"><summary>Menu</summary>{sidebar(cur)}</details></header>
 <div class="shell">{sidebar(cur)}<main id="main">{main}</main>{rail}</div>
 <footer class="foot"><div><p class="foot-h">Handoff Kit</p><p>Open source AI skills for the production half of design work. MIT license.</p></div>
-<div><p class="foot-h">Use it</p><a href="/install/">Install</a><a href="/handoff-kit.zip" download>Download the kit</a></div>
+<div><p class="foot-h">Use it</p><a href="/install/">Install</a><a href="/handoff-kit.zip" download>Download the kit</a><a href="https://github.com/patresaba/handoff-kit">Source on GitHub</a></div>
 <div><p class="foot-h">See it run</p><a href="{PORTFOLIO}/#agency-ai-workflow">Site pipeline case study</a><a href="{PORTFOLIO}/#enterprise-ai-workflow">Spec pipeline case study</a></div>
 <div><p class="foot-h">Made by</p><a href="{PORTFOLIO}">Pat Berganio</a><a href="mailto:patberganio@gmail.com">patberganio@gmail.com</a></div>
 <p class="foot-meta">{VERSION} · Updated {UPDATED}</p></footer>
@@ -221,7 +221,7 @@ def home():
 <p class="crumb">Open source · {VERSION} · {len(ORDER)} skills</p>
 <h1>The production half of design, as AI skills.</h1>
 <p class="lede">Handoff Kit covers the stretch between "the direction is approved" and "this is ready to build." Point an agent that can drive Figma at an approved homepage or a ticket, and it runs the same steps a design lead would, with a person making every call that matters.</p>
-<div class="cta"><a class="btn dark" href="/install/">Install the kit</a><a class="btn" href="/handoff-kit.zip" download>Download .zip</a></div>
+<div class="cta"><a class="btn dark" href="/install/">Install the kit</a><a class="btn" href="/handoff-kit.zip" download>Download .zip</a><a class="btn" href="https://github.com/patresaba/handoff-kit">View on GitHub</a></div>
 </section>
 <section class="proof">
 <figure><img src="/img/site-after.webp" alt="A demo Services page built and checked by the site pipeline" loading="lazy"><figcaption><b>Site pipeline</b> A demo page, built from a copy doc and checked line by line.</figcaption></figure>
@@ -240,7 +240,7 @@ def install():
 <p class="crumb">Use the kit</p><h1>Install</h1>
 <p class="lede">Handoff Kit is a folder of <code>SKILL.md</code> files. Any agent that reads skills and can drive Figma can run it, for example Claude Code with the Figma MCP server.</p>
 <div class="body">
-<h2 id="get">1. Get the kit</h2><p>Download the zip and unpack it next to your project.</p>
+<h2 id="get">1. Get the kit</h2><p>Download the zip and unpack it next to your project, or clone it from <a href="https://github.com/patresaba/handoff-kit">GitHub</a>.</p>
 <div class="cta"><a class="btn dark" href="/handoff-kit.zip" download>Download handoff-kit.zip</a></div>
 <h2 id="copy">2. Copy the skills in</h2><p>For one project, copy the folders into the project's skills folder:</p>{copybox("cp -r handoff-kit/skills/* .claude/skills/")}
 <p>For every project on your machine:</p>{copybox("cp -r handoff-kit/skills/* ~/.claude/skills/")}
