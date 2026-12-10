@@ -1,6 +1,6 @@
 ---
 name: site-07-asset-sections
-description: Handoff Kit step 07. Document every image slot of every page in Figma, on Desktop and Mobile, as named and sized frames in one Assets Section per page, and save a slot list for image sourcing. Safe to rerun: it syncs instead of duplicating.
+description: "Handoff Kit step 07. Document every image slot of every page in Figma, on Desktop and Mobile, as named and sized frames in one Assets Section per page, and save a slot list for image sourcing. Safe to rerun: it syncs instead of duplicating."
 ---
 
 # Step 07: Asset sections

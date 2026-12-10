@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spacing pass · Handoff Kit</title><meta name="description" content="Audit and fix spacing in Figma so it shows how things relate - tighter inside a group, looser between groups - using auto-layout gap and padding bound to the file&#x27;s spacing variables. Use for &quot;fix the spacing&quot;, &quot;this feels cramped or loose&quot;, &quot;make the spacing consistent&quot; or as a cleanup pass before handoff.">
+<meta property="og:title" content="Spacing pass · Handoff Kit"><meta property="og:description" content="Audit and fix spacing in Figma so it shows how things relate - tighter inside a group, looser between groups - using auto-layout gap and padding bound to the file&#x27;s spacing variables. Use for &quot;fix the spacing&quot;, &quot;this feels cramped or loose&quot;, &quot;make the spacing consistent&quot; or as a cleanup pass before handoff.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Bricolage+Grotesque:opsz,wght@12..96,500..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"></head>
+<body>
+<header class="top"><a class="brand" href="/"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1a1918"/><path d="M9 11h14M9 16h9M9 21h11" stroke="#fbfaf8" stroke-width="2.4" stroke-linecap="round"/><circle cx="23" cy="21" r="2.6" fill="#8fd3b4"/></svg><span>Handoff Kit</span><em>v0.3</em></a>
+<nav class="top-nav"><a href="/#skills">Skills</a><a href="/install/">Install</a><a href="/handoff-kit.zip" download>Download</a><a class="by" href="https://www.patberganio.com">By Pat Berganio</a></nav>
+<details class="mnav"><summary>Menu</summary><nav class="side" aria-label="Skills"><a class="side-top" href="/">Overview</a><a class="side-top" href="/install/">Install</a><p class="side-h"><span class="dot g-found"></span>Foundations</p><ul><li><a href="/skills/design-principles/"><span class="st"></span>Design principles</a></li><li><a href="/skills/context-scan/"><span class="st"></span>Context scan</a></li><li><a href="/skills/figma-craft/"><span class="st"></span>Figma craft</a></li></ul><p class="side-h"><span class="dot g-dir"></span>Direction</p><ul><li><a href="/skills/homepage-directions/"><span class="st"></span>Homepage directions</a></li><li><a href="/skills/brief-to-screen/"><span class="st"></span>Brief to screen</a></li></ul><p class="side-h"><span class="dot g-site"></span>Site pipeline</p><ul><li><a href="/skills/build-site-mockups/"><span class="st">All</span>Run the site pipeline</a></li><li><a href="/skills/site-01-type-setup/"><span class="st">01</span>Type setup</a></li><li><a href="/skills/site-02-copy-extract/"><span class="st">02</span>Copy extract</a></li><li><a href="/skills/site-03-components/"><span class="st">03</span>Components</a></li><li><a href="/skills/site-04-desktop-pages/"><span class="st">04</span>Desktop pages</a></li><li><a href="/skills/site-05-mobile-pages/"><span class="st">05</span>Mobile pages</a></li><li><a href="/skills/site-06-navigation-states/"><span class="st">06</span>Navigation states</a></li><li><a href="/skills/site-07-asset-sections/"><span class="st">07</span>Asset sections</a></li><li><a href="/skills/site-08-images/"><span class="st">08</span>Images</a></li><li><a href="/skills/site-09-web-assets/"><span class="st">09</span>Web assets</a></li><li><a href="/skills/site-10-handoff-check/"><span class="st">10</span>Handoff check</a></li></ul><p class="side-h"><span class="dot g-spec"></span>Spec pipeline</p><ul><li><a href="/skills/ticket-to-spec/"><span class="st">All</span>Run the spec pipeline</a></li><li><a href="/skills/spec-01-frame/"><span class="st">01</span>Frame</a></li><li><a href="/skills/spec-02-concepts/"><span class="st">02</span>Concepts</a></li><li><a href="/skills/spec-03-states/"><span class="st">03</span>States</a></li><li><a href="/skills/spec-04-write-spec/"><span class="st">04</span>Write spec</a></li></ul><p class="side-h"><span class="dot g-check"></span>Reviews</p><ul><li><a href="/skills/copy-audit/"><span class="st"></span>Copy audit</a></li><li><a href="/skills/usability-audit/"><span class="st"></span>Usability audit</a></li><li><a href="/skills/design-system-audit/"><span class="st"></span>Design system audit</a></li><li><a href="/skills/spacing-pass/" class=on aria-current=page><span class="st"></span>Spacing pass</a></li></ul></nav></details></header>
+<div class="shell"><nav class="side" aria-label="Skills"><a class="side-top" href="/">Overview</a><a class="side-top" href="/install/">Install</a><p class="side-h"><span class="dot g-found"></span>Foundations</p><ul><li><a href="/skills/design-principles/"><span class="st"></span>Design principles</a></li><li><a href="/skills/context-scan/"><span class="st"></span>Context scan</a></li><li><a href="/skills/figma-craft/"><span class="st"></span>Figma craft</a></li></ul><p class="side-h"><span class="dot g-dir"></span>Direction</p><ul><li><a href="/skills/homepage-directions/"><span class="st"></span>Homepage directions</a></li><li><a href="/skills/brief-to-screen/"><span class="st"></span>Brief to screen</a></li></ul><p class="side-h"><span class="dot g-site"></span>Site pipeline</p><ul><li><a href="/skills/build-site-mockups/"><span class="st">All</span>Run the site pipeline</a></li><li><a href="/skills/site-01-type-setup/"><span class="st">01</span>Type setup</a></li><li><a href="/skills/site-02-copy-extract/"><span class="st">02</span>Copy extract</a></li><li><a href="/skills/site-03-components/"><span class="st">03</span>Components</a></li><li><a href="/skills/site-04-desktop-pages/"><span class="st">04</span>Desktop pages</a></li><li><a href="/skills/site-05-mobile-pages/"><span class="st">05</span>Mobile pages</a></li><li><a href="/skills/site-06-navigation-states/"><span class="st">06</span>Navigation states</a></li><li><a href="/skills/site-07-asset-sections/"><span class="st">07</span>Asset sections</a></li><li><a href="/skills/site-08-images/"><span class="st">08</span>Images</a></li><li><a href="/skills/site-09-web-assets/"><span class="st">09</span>Web assets</a></li><li><a href="/skills/site-10-handoff-check/"><span class="st">10</span>Handoff check</a></li></ul><p class="side-h"><span class="dot g-spec"></span>Spec pipeline</p><ul><li><a href="/skills/ticket-to-spec/"><span class="st">All</span>Run the spec pipeline</a></li><li><a href="/skills/spec-01-frame/"><span class="st">01</span>Frame</a></li><li><a href="/skills/spec-02-concepts/"><span class="st">02</span>Concepts</a></li><li><a href="/skills/spec-03-states/"><span class="st">03</span>States</a></li><li><a href="/skills/spec-04-write-spec/"><span class="st">04</span>Write spec</a></li></ul><p class="side-h"><span class="dot g-check"></span>Reviews</p><ul><li><a href="/skills/copy-audit/"><span class="st"></span>Copy audit</a></li><li><a href="/skills/usability-audit/"><span class="st"></span>Usability audit</a></li><li><a href="/skills/design-system-audit/"><span class="st"></span>Design system audit</a></li><li><a href="/skills/spacing-pass/" class=on aria-current=page><span class="st"></span>Spacing pass</a></li></ul></nav><main id="main"><article class="doc">
+<p class="crumb"><span class="dot g-check"></span>Reviews · Review</p>
+<h1>Spacing pass</h1>
+<p class="lede">Audit and fix spacing in Figma so it shows how things relate - tighter inside a group, looser between groups - using auto-layout gap and padding bound to the file&#x27;s spacing variables. Use for &quot;fix the spacing&quot;, &quot;this feels cramped or loose&quot;, &quot;make the spacing consistent&quot; or as a cleanup pass before handoff.</p>
+<dl class="glance g-check">
+<div><dt>Starts from</dt><dd>A frame or page and the file&#x27;s spacing variables</dd></div>
+<div><dt>Hands back</dt><dd>Spacing checked against a proximity scale, fixed on request</dd></div>
+<div><dt>Runs alone</dt><dd>Yes. Give it these inputs and it runs without the other steps.</dd></div>
+</dl>
+<div class="use"><div class="cmd"><code>cp -r handoff-kit/skills/spacing-pass .claude/skills/</code><button type="button" data-copy="cp -r handoff-kit/skills/spacing-pass .claude/skills/">Copy</button></div><div class="files"><span>Files</span><a href="/raw/spacing-pass/SKILL.md">SKILL.md</a></div></div>
+<div class="body"><p>A review skill from the Handoff Kit. Spacing is how a layout says which things belong together. When every gap is the same, nothing groups; when gaps are random, the page feels unfinished even if every piece is right.</p>
+<p>Two modes: <strong>audit</strong> (report only, the default) and <strong>apply</strong> (fix, when the person asks).</p>
+<h2 id="house-rules-edit-for-your-team">House rules (edit for your team)</h2>
+<ul>
+<li>Spacing comes from auto-layout gap and padding, never from spacer frames or nudged positions.</li>
+<li>Every gap, padding and radius binds to a spacing variable. If the file has none, propose a scale and stop for approval before creating it.</li>
+<li>Never change text, colors or components in this pass. Spacing only.</li>
+<li>Your scale and levels (defaults below).</li>
+</ul>
+<h2 id="the-idea-proximity-shows-relationships">The idea: proximity shows relationships</h2>
+<p>Things that belong together sit closer than things that do not. Each level out gets a clearly larger step, so the eye reads the structure without borders or boxes.</p>
+<p>Default levels on a 4px base (adjust to the file's scale):</p>
+<table>
+<thead>
+<tr>
+<th>Level</th>
+<th>What it separates</th>
+<th>Typical step</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Inside an element</td>
+<td>Icon and its label, a label and its input</td>
+<td>4 to 8</td>
+</tr>
+<tr>
+<td>2. Inside a group</td>
+<td>Title and body in a card, items in a list</td>
+<td>8 to 16</td>
+</tr>
+<tr>
+<td>3. Between groups</td>
+<td>Card to card, field group to field group</td>
+<td>16 to 32</td>
+</tr>
+<tr>
+<td>4. Between sections</td>
+<td>Section to section on a page</td>
+<td>64 to 128</td>
+</tr>
+</tbody>
+</table>
+<p>Rules of thumb:
+- The space around a group is larger than the space inside it.
+- Adjacent levels differ by at least one clear step (for example 16 inside, 32 between), not by 2 or 4 pixels.
+- Padding inside a container is at least as large as the gaps between its children.
+- Mobile steps down one level at the section level, not everywhere.</p>
+<h2 id="inputs">Inputs</h2>
+<ul>
+<li>The frame or page (a Figma link with a node ID).</li>
+<li>The file's spacing variables. Find them first: number variables named like <code>spacing/8</code> or <code>space/16</code>, in 4 or 8px steps. Run <a class="ref" href="/skills/context-scan/"><code>context-scan</code></a> if unsure.</li>
+</ul>
+<h2 id="audit">Audit</h2>
+<p>For each auto-layout container in scope:
+1. Record its gap and paddings, and whether each is bound to a variable.
+2. Place it on a level (element, group, between groups, section).
+3. Flag: values off the scale; unbound values; inside gaps that are equal to or larger than outside gaps; spacer frames; children placed absolutely inside a layout; inconsistent gaps between siblings of the same kind.</p>
+<h2 id="apply-only-when-asked">Apply (only when asked)</h2>
+<ul>
+<li>Back up the frame with a dated name first.</li>
+<li>Replace spacer frames with the parent's gap or padding.</li>
+<li>Snap each value to the scale step for its level, and bind it to the variable.</li>
+<li>Keep sizes that are set on purpose (fixed card widths, image heights).</li>
+<li>Screenshot once after, and check for text that now wraps or clips.</li>
+</ul>
+<h2 id="report">Report</h2>
+<pre><code># Spacing pass: &lt;frame&gt;, &lt;YYYY-MM-DD&gt; (&lt;audit or apply&gt;)
+
+Scale used: &lt;variables, e.g. spacing/4 ... spacing/128&gt;
+
+| Where | Level | Now | Should be | Note |
+|---|---|---|---|---|
+| Card / Pricing (31:20) | Group | gap 13 (raw) | spacing/12 | Off scale, unbound |
+| Features (31:4) | Between groups | gap 16 | spacing/32 | Same as the gap inside the cards |
+
+Summary: &lt;counts: off scale, unbound, inverted hierarchy, spacer frames&gt;
+Changed (apply mode): &lt;list with node IDs&gt;
+</code></pre></div>
+<a class="demo" href="https://www.patberganio.com/#agency-ai-workflow"><span>See it run</span>See a copy audit catch five planted mistakes →</a>
+<nav class="pn"><a class="prev" href="/skills/design-system-audit/"><span>Previous</span>Design system audit</a><span></span></nav>
+<p class="meta">Skill name <code>spacing-pass</code> · v0.3 · Updated December 2026</p>
+</article></main><aside class="rail"><p class="rail-h">On this page</p><a href="#house-rules-edit-for-your-team">House rules (edit for your team)</a><a href="#the-idea-proximity-shows-relationships">The idea: proximity shows relationships</a><a href="#inputs">Inputs</a><a href="#audit">Audit</a><a href="#apply-only-when-asked">Apply (only when asked)</a><a href="#report">Report</a></aside></div>
+<footer class="foot"><div><p class="foot-h">Handoff Kit</p><p>Open source AI skills for the production half of design work. MIT license.</p></div>
+<div><p class="foot-h">Use it</p><a href="/install/">Install</a><a href="/handoff-kit.zip" download>Download the kit</a></div>
+<div><p class="foot-h">See it run</p><a href="https://www.patberganio.com/#agency-ai-workflow">Site pipeline case study</a><a href="https://www.patberganio.com/#enterprise-ai-workflow">Spec pipeline case study</a></div>
+<div><p class="foot-h">Made by</p><a href="https://www.patberganio.com">Pat Berganio</a><a href="mailto:patberganio@gmail.com">patberganio@gmail.com</a></div>
+<p class="foot-meta">v0.3 · Updated December 2026</p></footer>
+<script>document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard&&navigator.clipboard.writeText(b.getAttribute('data-copy')).then(()=>{const t=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=t,1400)})}));</script>
+</body></html>

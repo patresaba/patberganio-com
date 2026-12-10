@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Usability audit · Handoff Kit</title><meta name="description" content="Scored usability audit of a site, page, flow or Figma design using Nielsen&#x27;s 10 heuristics, Krug&#x27;s principles, a 0 to 4 severity scale and a dark-pattern check, with findings tied to node IDs or URLs. Use for &quot;usability audit&quot;, &quot;UX review&quot;, &quot;QA this flow&quot; or &quot;why is this confusing&quot;.">
+<meta property="og:title" content="Usability audit · Handoff Kit"><meta property="og:description" content="Scored usability audit of a site, page, flow or Figma design using Nielsen&#x27;s 10 heuristics, Krug&#x27;s principles, a 0 to 4 severity scale and a dark-pattern check, with findings tied to node IDs or URLs. Use for &quot;usability audit&quot;, &quot;UX review&quot;, &quot;QA this flow&quot; or &quot;why is this confusing&quot;.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Bricolage+Grotesque:opsz,wght@12..96,500..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"></head>
+<body>
+<header class="top"><a class="brand" href="/"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1a1918"/><path d="M9 11h14M9 16h9M9 21h11" stroke="#fbfaf8" stroke-width="2.4" stroke-linecap="round"/><circle cx="23" cy="21" r="2.6" fill="#8fd3b4"/></svg><span>Handoff Kit</span><em>v0.3</em></a>
+<nav class="top-nav"><a href="/#skills">Skills</a><a href="/install/">Install</a><a href="/handoff-kit.zip" download>Download</a><a class="by" href="https://www.patberganio.com">By Pat Berganio</a></nav>
+<details class="mnav"><summary>Menu</summary><nav class="side" aria-label="Skills"><a class="side-top" href="/">Overview</a><a class="side-top" href="/install/">Install</a><p class="side-h"><span class="dot g-found"></span>Foundations</p><ul><li><a href="/skills/design-principles/"><span class="st"></span>Design principles</a></li><li><a href="/skills/context-scan/"><span class="st"></span>Context scan</a></li><li><a href="/skills/figma-craft/"><span class="st"></span>Figma craft</a></li></ul><p class="side-h"><span class="dot g-dir"></span>Direction</p><ul><li><a href="/skills/homepage-directions/"><span class="st"></span>Homepage directions</a></li><li><a href="/skills/brief-to-screen/"><span class="st"></span>Brief to screen</a></li></ul><p class="side-h"><span class="dot g-site"></span>Site pipeline</p><ul><li><a href="/skills/build-site-mockups/"><span class="st">All</span>Run the site pipeline</a></li><li><a href="/skills/site-01-type-setup/"><span class="st">01</span>Type setup</a></li><li><a href="/skills/site-02-copy-extract/"><span class="st">02</span>Copy extract</a></li><li><a href="/skills/site-03-components/"><span class="st">03</span>Components</a></li><li><a href="/skills/site-04-desktop-pages/"><span class="st">04</span>Desktop pages</a></li><li><a href="/skills/site-05-mobile-pages/"><span class="st">05</span>Mobile pages</a></li><li><a href="/skills/site-06-navigation-states/"><span class="st">06</span>Navigation states</a></li><li><a href="/skills/site-07-asset-sections/"><span class="st">07</span>Asset sections</a></li><li><a href="/skills/site-08-images/"><span class="st">08</span>Images</a></li><li><a href="/skills/site-09-web-assets/"><span class="st">09</span>Web assets</a></li><li><a href="/skills/site-10-handoff-check/"><span class="st">10</span>Handoff check</a></li></ul><p class="side-h"><span class="dot g-spec"></span>Spec pipeline</p><ul><li><a href="/skills/ticket-to-spec/"><span class="st">All</span>Run the spec pipeline</a></li><li><a href="/skills/spec-01-frame/"><span class="st">01</span>Frame</a></li><li><a href="/skills/spec-02-concepts/"><span class="st">02</span>Concepts</a></li><li><a href="/skills/spec-03-states/"><span class="st">03</span>States</a></li><li><a href="/skills/spec-04-write-spec/"><span class="st">04</span>Write spec</a></li></ul><p class="side-h"><span class="dot g-check"></span>Reviews</p><ul><li><a href="/skills/copy-audit/"><span class="st"></span>Copy audit</a></li><li><a href="/skills/usability-audit/" class=on aria-current=page><span class="st"></span>Usability audit</a></li><li><a href="/skills/design-system-audit/"><span class="st"></span>Design system audit</a></li><li><a href="/skills/spacing-pass/"><span class="st"></span>Spacing pass</a></li></ul></nav></details></header>
+<div class="shell"><nav class="side" aria-label="Skills"><a class="side-top" href="/">Overview</a><a class="side-top" href="/install/">Install</a><p class="side-h"><span class="dot g-found"></span>Foundations</p><ul><li><a href="/skills/design-principles/"><span class="st"></span>Design principles</a></li><li><a href="/skills/context-scan/"><span class="st"></span>Context scan</a></li><li><a href="/skills/figma-craft/"><span class="st"></span>Figma craft</a></li></ul><p class="side-h"><span class="dot g-dir"></span>Direction</p><ul><li><a href="/skills/homepage-directions/"><span class="st"></span>Homepage directions</a></li><li><a href="/skills/brief-to-screen/"><span class="st"></span>Brief to screen</a></li></ul><p class="side-h"><span class="dot g-site"></span>Site pipeline</p><ul><li><a href="/skills/build-site-mockups/"><span class="st">All</span>Run the site pipeline</a></li><li><a href="/skills/site-01-type-setup/"><span class="st">01</span>Type setup</a></li><li><a href="/skills/site-02-copy-extract/"><span class="st">02</span>Copy extract</a></li><li><a href="/skills/site-03-components/"><span class="st">03</span>Components</a></li><li><a href="/skills/site-04-desktop-pages/"><span class="st">04</span>Desktop pages</a></li><li><a href="/skills/site-05-mobile-pages/"><span class="st">05</span>Mobile pages</a></li><li><a href="/skills/site-06-navigation-states/"><span class="st">06</span>Navigation states</a></li><li><a href="/skills/site-07-asset-sections/"><span class="st">07</span>Asset sections</a></li><li><a href="/skills/site-08-images/"><span class="st">08</span>Images</a></li><li><a href="/skills/site-09-web-assets/"><span class="st">09</span>Web assets</a></li><li><a href="/skills/site-10-handoff-check/"><span class="st">10</span>Handoff check</a></li></ul><p class="side-h"><span class="dot g-spec"></span>Spec pipeline</p><ul><li><a href="/skills/ticket-to-spec/"><span class="st">All</span>Run the spec pipeline</a></li><li><a href="/skills/spec-01-frame/"><span class="st">01</span>Frame</a></li><li><a href="/skills/spec-02-concepts/"><span class="st">02</span>Concepts</a></li><li><a href="/skills/spec-03-states/"><span class="st">03</span>States</a></li><li><a href="/skills/spec-04-write-spec/"><span class="st">04</span>Write spec</a></li></ul><p class="side-h"><span class="dot g-check"></span>Reviews</p><ul><li><a href="/skills/copy-audit/"><span class="st"></span>Copy audit</a></li><li><a href="/skills/usability-audit/" class=on aria-current=page><span class="st"></span>Usability audit</a></li><li><a href="/skills/design-system-audit/"><span class="st"></span>Design system audit</a></li><li><a href="/skills/spacing-pass/"><span class="st"></span>Spacing pass</a></li></ul></nav><main id="main"><article class="doc">
+<p class="crumb"><span class="dot g-check"></span>Reviews · Review</p>
+<h1>Usability audit</h1>
+<p class="lede">Scored usability audit of a site, page, flow or Figma design using Nielsen&#x27;s 10 heuristics, Krug&#x27;s principles, a 0 to 4 severity scale and a dark-pattern check, with findings tied to node IDs or URLs. Use for &quot;usability audit&quot;, &quot;UX review&quot;, &quot;QA this flow&quot; or &quot;why is this confusing&quot;.</p>
+<dl class="glance g-check">
+<div><dt>Starts from</dt><dd>A Figma design, a live page or screenshots</dd></div>
+<div><dt>Hands back</dt><dd>A scored audit with severity, heuristic, location and fix for every finding</dd></div>
+<div><dt>Runs alone</dt><dd>Yes. Give it these inputs and it runs without the other steps.</dd></div>
+</dl>
+<div class="use"><div class="cmd"><code>cp -r handoff-kit/skills/usability-audit .claude/skills/</code><button type="button" data-copy="cp -r handoff-kit/skills/usability-audit .claude/skills/">Copy</button></div><div class="files"><span>Files</span><a href="/raw/usability-audit/SKILL.md">SKILL.md</a></div></div>
+<div class="body"><p>A review skill from the Handoff Kit. Adapted from wondelai/skills (ux-heuristics, MIT license), condensed and rewritten for design handoff work.</p>
+<p>People scan, settle for the first reasonable option and muddle through. Every page should be obvious at a glance; anything that makes someone stop and think is a usability problem.</p>
+<h2 id="house-rules-edit-for-your-team">House rules (edit for your team)</h2>
+<ul>
+<li><strong>Copy is sacred.</strong> Never rewrite copy in the design or present rewritten copy as a fix. Copy observations (jargon, long paragraphs, vague buttons, missing error text) go in a separate Notes for content section. Layout fixes for text-heavy areas (designed bullet blocks, splitting wide text, hierarchy) are fair findings.</li>
+<li>Report first. Change the design only when the person asks.</li>
+<li>Every finding names where it is: a node ID, or a URL plus section.</li>
+</ul>
+<h2 id="inputs">Inputs</h2>
+<ul>
+<li>A Figma link: map the page structure, screenshot each frame, and read structure where it matters. Anchor findings to node IDs.</li>
+<li>A live or staging URL: review the rendered page at desktop and mobile widths.</li>
+<li>Screenshots: review as given, and say that structure and states were not inspected.</li>
+</ul>
+<p>Say which kind of surface it is, because it changes what applies:
+- <strong>Marketing site:</strong> orientation, navigation, CTA clarity, scannability, forms, the contact pattern. Search and expert efficiency (heuristics 7 and 10) are often not applicable.
+- <strong>Product UI:</strong> all 10 heuristics apply, plus states, error recovery and efficiency for people who use it every day.</p>
+<h2 id="krugs-principles">Krug's principles</h2>
+<ol>
+<li>Don't make me think: clear labels beat clever ones; vague links and buttons cause hesitation.</li>
+<li>Confidence matters more than clicks: three obvious clicks beat one that needs thought.</li>
+<li>Cut needless words: flag filler and instructions nobody reads (as content notes).</li>
+<li>The trunk test: dropped on any page, a person can tell what site this is, what page, the main sections, their options, and where they are. Page titles match the link that was clicked; the current nav item is marked.</li>
+</ol>
+<h2 id="nielsens-10-heuristics">Nielsen's 10 heuristics</h2>
+<ol>
+<li>Visibility of system status: every action is acknowledged (loading, sent, saved). Silent failures destroy trust.</li>
+<li>Match with the real world: the users' words and natural order.</li>
+<li>User control and freedom: clear exits and cancel; back never breaks; undo beats "are you sure?".</li>
+<li>Consistency and standards: one term per concept; logo and nav in the same place on every page.</li>
+<li>Error prevention: constrained inputs, sensible defaults, unsaved-changes warnings.</li>
+<li>Recognition over recall: show options, breadcrumbs, pre-filled fields.</li>
+<li>Flexibility and efficiency: shortcuts and bulk actions for experts, progressive disclosure for newcomers.</li>
+<li>Aesthetic and minimalist design: every element earns its place; one primary action per view.</li>
+<li>Error recovery: say what happened, why, and how to fix it; keep what the person typed.</li>
+<li>Help and documentation: task-focused and in context.</li>
+</ol>
+<h2 id="severity">Severity</h2>
+<table>
+<thead>
+<tr>
+<th>Severity</th>
+<th>Meaning</th>
+<th>Priority</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Not a usability problem</td>
+<td>Ignore</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Cosmetic</td>
+<td>Fix if time</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Minor: delay or frustration</td>
+<td>Schedule</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Major: significant task failure</td>
+<td>Fix soon</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Catastrophic: blocks the task</td>
+<td>Fix now</td>
+</tr>
+</tbody>
+</table>
+<p>Weigh how often it happens, how much it hurts, and whether people can get past it.</p>
+<h2 id="quick-diagnostic">Quick diagnostic</h2>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>If no</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Can I tell what site and page this is right away?</td>
+<td>Clear logo, page title, active nav state</td>
+</tr>
+<tr>
+<td>Is the main action obvious?</td>
+<td>Hierarchy, one primary action</td>
+</tr>
+<tr>
+<td>Does the navigation pass the trunk test?</td>
+<td>Labels, a you-are-here indicator</td>
+</tr>
+<tr>
+<td>Can I find search (if the site has it)?</td>
+<td>Visible search in the header</td>
+</tr>
+<tr>
+<td>Does the system show what is happening?</td>
+<td>Loading, confirmation and progress states</td>
+</tr>
+<tr>
+<td>Are error messages helpful?</td>
+<td>Cause plus fix (flag the wording for content)</td>
+</tr>
+<tr>
+<td>Can people undo or go back?</td>
+<td>Cancel, back and close on overlays</td>
+</tr>
+<tr>
+<td>Does it work without hover?</td>
+<td>Visible alternatives for touch and keyboard</td>
+</tr>
+<tr>
+<td>Are interactive elements labeled?</td>
+<td>Text labels on icons</td>
+</tr>
+<tr>
+<td>Does anything make me think "huh?"</td>
+<td>Simplify the structure</td>
+</tr>
+</tbody>
+</table>
+<h2 id="common-problems-to-check">Common problems to check</h2>
+<p>Icon-only navigation; too many choices; no you-are-here indicator; no inline validation; unclear required fields; walls of text; hover-only information; tap targets under 44 by 44px; text contrast under 4.5:1 (3:1 for large text and UI parts); nav that moves between pages; no loading or success feedback; dead-end errors.</p>
+<h2 id="dark-patterns">Dark patterns</h2>
+<p>Flag any: hard-to-cancel flows, easy in and hard out, confirmshaming, hidden costs, misleading labels that funnel people. Always severity 3 or higher.</p>
+<h2 id="score">Score</h2>
+<p>Start at 10. Subtract about 2 for each failed diagnostic row tied to a severity 3 or 4 issue, and about 1 for each row tied to severity 1 or 2. Bands: 9 to 10, no severity 3+ issues and at most one failed row; 6 to 8, some major issues; 3 to 5, a catastrophic issue or many failed rows; 2 or below, core tasks blocked.</p>
+<h2 id="report">Report</h2>
+<ol>
+<li>The surface, the pages or frames reviewed, and how (Figma structure, live render, or screenshots only).</li>
+<li>Score out of 10 and the two weakest heuristics.</li>
+<li>Findings table: severity, heuristic, finding, location (node ID or URL plus section), fix.</li>
+<li>Notes for content: copy observations, no rewrites.</li>
+<li>What it takes to reach 10 out of 10, in priority order.</li>
+</ol>
+<p>When heuristics pull against each other: progressive disclosure for simplicity over flexibility; consistent patterns with prominence where it matters; undo over confirmation dialogs; primary actions visible, secondary ones tucked away.</p></div>
+<a class="demo" href="https://www.patberganio.com/#agency-ai-workflow"><span>See it run</span>See a copy audit catch five planted mistakes →</a>
+<nav class="pn"><a class="prev" href="/skills/copy-audit/"><span>Previous</span>Copy audit</a><a class="next" href="/skills/design-system-audit/"><span>Next</span>Design system audit</a></nav>
+<p class="meta">Skill name <code>usability-audit</code> · v0.3 · Updated December 2026</p>
+</article></main><aside class="rail"><p class="rail-h">On this page</p><a href="#house-rules-edit-for-your-team">House rules (edit for your team)</a><a href="#inputs">Inputs</a><a href="#krugs-principles">Krug&#x27;s principles</a><a href="#nielsens-10-heuristics">Nielsen&#x27;s 10 heuristics</a><a href="#severity">Severity</a><a href="#quick-diagnostic">Quick diagnostic</a><a href="#common-problems-to-check">Common problems to check</a><a href="#dark-patterns">Dark patterns</a><a href="#score">Score</a><a href="#report">Report</a></aside></div>
+<footer class="foot"><div><p class="foot-h">Handoff Kit</p><p>Open source AI skills for the production half of design work. MIT license.</p></div>
+<div><p class="foot-h">Use it</p><a href="/install/">Install</a><a href="/handoff-kit.zip" download>Download the kit</a></div>
+<div><p class="foot-h">See it run</p><a href="https://www.patberganio.com/#agency-ai-workflow">Site pipeline case study</a><a href="https://www.patberganio.com/#enterprise-ai-workflow">Spec pipeline case study</a></div>
+<div><p class="foot-h">Made by</p><a href="https://www.patberganio.com">Pat Berganio</a><a href="mailto:patberganio@gmail.com">patberganio@gmail.com</a></div>
+<p class="foot-meta">v0.3 · Updated December 2026</p></footer>
+<script>document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',()=>{navigator.clipboard&&navigator.clipboard.writeText(b.getAttribute('data-copy')).then(()=>{const t=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=t,1400)})}));</script>
+</body></html>

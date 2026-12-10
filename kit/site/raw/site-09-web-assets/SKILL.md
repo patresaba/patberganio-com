@@ -1,6 +1,6 @@
 ---
 name: site-09-web-assets
-description: Handoff Kit step 09. Build a website's launch assets in Figma from the approved design: a presentation cover with device mockups, a full-width homepage screenshot, social share images (Open Graph and X/Twitter sizes) and favicons in every standard size. Use on its own for "make the OG images and favicons".
+description: "Handoff Kit step 09. Build a website's launch assets in Figma from the approved design: a presentation cover with device mockups, a full-width homepage screenshot, social share images (Open Graph and X/Twitter sizes) and favicons in every standard size. Use on its own for \"make the OG images and favicons\"."
 ---
 
 # Step 09: Web assets

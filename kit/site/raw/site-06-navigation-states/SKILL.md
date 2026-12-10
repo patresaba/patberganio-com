@@ -1,6 +1,6 @@
 ---
 name: site-06-navigation-states
-description: Handoff Kit step 06. Design every open navigation state in Figma that a static homepage never shows: each desktop dropdown in context, the mobile menu, and each expanded mobile submenu, with labels traced to the site's real page names.
+description: "Handoff Kit step 06. Design every open navigation state in Figma that a static homepage never shows: each desktop dropdown in context, the mobile menu, and each expanded mobile submenu, with labels traced to the site's real page names."
 ---
 
 # Step 06: Navigation states

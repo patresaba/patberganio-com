@@ -1,6 +1,6 @@
 ---
 name: spec-01-frame
-description: Handoff Kit spec step 01. Frame a product ticket before any design work: who it is for, the problem, the outcome, constraints, what already exists, assumptions and the questions that must be answered. Use on its own for "help me understand this ticket" or "frame this problem".
+description: "Handoff Kit spec step 01. Frame a product ticket before any design work: who it is for, the problem, the outcome, constraints, what already exists, assumptions and the questions that must be answered. Use on its own for \"help me understand this ticket\" or \"frame this problem\"."
 ---
 
 # Spec step 01: Frame
