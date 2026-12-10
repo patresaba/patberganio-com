@@ -29,11 +29,13 @@
 </ol>
 <p>If the Figma link has no node ID, ask for one before starting.</p>
 <h2 id="a-re-run-the-core-audits">A. Re-run the core audits</h2>
-<p>These come first because most checklist items depend on them.
-1. <strong>Copy audit:</strong> every Desktop frame's visible text (skip nav and footer) diffed against <code>copy.txt</code> (rerun <a class="ref" href="/skills/site-02-copy-extract/"><code>site-02-copy-extract</code></a> if missing; recheck the doc for copy added since Step 04 and swap it in verbatim first; the full method is in <a class="ref" href="/skills/copy-audit/"><code>copy-audit</code></a>). Missing, extra and changed lines are fixed until clean. Bracket labels equal button labels.
-2. <strong>Mobile parity:</strong> each Mobile frame's ordered text equals its Desktop twin, homepage included.
-3. <strong>Required pages:</strong> every required page exists on Desktop and Mobile; <code>missing_copy.json</code> matches; every placeholder layer carries <code>[Placeholder]</code>.
-4. <strong>Structure:</strong> no overlapping Sections, no spacer frames, every text layer on a style, fills bound to variables or images, the contact pattern used consistently.</p>
+<p>These come first because most checklist items depend on them.</p>
+<ol>
+<li><strong>Copy audit:</strong> every Desktop frame's visible text (skip nav and footer) diffed against <code>copy.txt</code> (rerun <a class="ref" href="/skills/site-02-copy-extract/"><code>site-02-copy-extract</code></a> if missing; recheck the doc for copy added since Step 04 and swap it in verbatim first; the full method is in <a class="ref" href="/skills/copy-audit/"><code>copy-audit</code></a>). Missing, extra and changed lines are fixed until clean. Bracket labels equal button labels.</li>
+<li><strong>Mobile parity:</strong> each Mobile frame's ordered text equals its Desktop twin, homepage included.</li>
+<li><strong>Required pages:</strong> every required page exists on Desktop and Mobile; <code>missing_copy.json</code> matches; every placeholder layer carries <code>[Placeholder]</code>.</li>
+<li><strong>Structure:</strong> no overlapping Sections, no spacer frames, every text layer on a style, fills bound to variables or images, the contact pattern used consistently.</li>
+</ol>
 <h2 id="b-inspect-for-the-checklist">B. Inspect for the checklist</h2>
 <p>Start shallow: list the page's top-level children (id, name, type, size, child count). Then drill into the Sections a checklist item needs (Components, each page Section, the contact pattern, any assets Section). Prefer short, targeted scripts; large pages time out when read whole.</p>
 <h2 id="c-mark-every-item">C. Mark every item</h2>

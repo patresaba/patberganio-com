@@ -44,13 +44,15 @@
 <li>Required pages often hide under other names (<code>Terms of Use</code>, <code>Privacy</code>, <code>Articles</code>, <code>Insights</code>). Search the whole doc before calling one missing.</li>
 </ul>
 <h2 id="c-write-the-specs">C. Write the specs</h2>
-<p>One JSON file per page in <code>specs/</code>, section by section, in doc order:
-- <code>heading</code>, <code>paragraphs</code>, <code>list_items</code>
-- <code>cards</code>: title / body / label groups
-- <code>faq</code>: question / answer pairs
-- <code>table</code>: rows
-- <code>buttons</code>: bracketed labels
-- <code>image_notes</code>: any image direction written in the doc</p>
+<p>One JSON file per page in <code>specs/</code>, section by section, in doc order:</p>
+<ul>
+<li><code>heading</code>, <code>paragraphs</code>, <code>list_items</code></li>
+<li><code>cards</code>: title / body / label groups</li>
+<li><code>faq</code>: question / answer pairs</li>
+<li><code>table</code>: rows</li>
+<li><code>buttons</code>: bracketed labels</li>
+<li><code>image_notes</code>: any image direction written in the doc</li>
+</ul>
 <p>Every string byte for byte. Empty doc sections are recorded as empty, never filled.</p>
 <h2 id="d-missing-copy">D. Missing copy</h2>
 <p>Write <code>missing_copy.json</code>: each page with no copy, or with empty sections, and which parts are missing. Required pages without copy are still built later, with obvious placeholder text.</p>

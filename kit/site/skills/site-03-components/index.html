@@ -35,19 +35,23 @@
 <li>Return node IDs from every write and keep working files, so work survives a context reset.</li>
 </ul>
 <h2 id="project-state-shared-by-all-steps">Project state (shared by all steps)</h2>
-<p>All steps share one Figma page, <code>Mockups &lt;YYYY-MM-DD&gt;</code> (created here, or by Step 02 if it ran in Figma first), and one state record stored on it with <code>page.setSharedPluginData('handoff_kit', key, JSON)</code>:
-- <code>project</code>: project name and short name (no spaces), copy doc link, homepage node IDs, page list (name, group, section ID, Desktop and Mobile frame IDs, copy status), reserved canvas positions, batch plan, and <code>steps</code> (each step's status and date).
-- <code>components</code>: module name to component set ID, with the pages that use it.</p>
+<p>All steps share one Figma page, <code>Mockups &lt;YYYY-MM-DD&gt;</code> (created here, or by Step 02 if it ran in Figma first), and one state record stored on it with <code>page.setSharedPluginData('handoff_kit', key, JSON)</code>:</p>
+<ul>
+<li><code>project</code>: project name and short name (no spaces), copy doc link, homepage node IDs, page list (name, group, section ID, Desktop and Mobile frame IDs, copy status), reserved canvas positions, batch plan, and <code>steps</code> (each step's status and date).</li>
+<li><code>components</code>: module name to component set ID, with the pages that use it.</li>
+</ul>
 <p>Read the record at the start, update it at the end. Never create a second mockups page for the same build. Working files (<code>copy.txt</code>, page specs, <code>missing_copy.json</code>) live in a working folder named <code>handoff_kit/&lt;ProjectShort&gt;/</code>.</p>
 <h2 id="a-inputs">A. Inputs</h2>
 <p>Read <code>project</code> and the page specs from Step 02 (<code>handoff_kit/&lt;ProjectShort&gt;/specs/</code>). If they are missing, run <a class="ref" href="/skills/site-02-copy-extract/"><code>site-02-copy-extract</code></a> first. Nothing is re-asked here.</p>
 <h2 id="b-set-up-the-mockups-page">B. Set up the mockups page</h2>
 <p>Read-only first: variables, text styles, existing components (nav, footer, buttons), the homepage's signature details (section spacing, heading accents, card radius and shadow, button variants, light and dark rhythm, hero, CTA, footer), and one screenshot.</p>
-<p>Then:
-- Create <code>Mockups &lt;YYYY-MM-DD&gt;</code> using today's date from a clock tool (never guessed). On a rerun, keep working on the existing page.
-- Duplicate the homepage into a <code>Homepage</code> Section with room on its right for <code>Homepage • Mobile</code>. Never edit the original.
-- Move the <code>Typography</code> Section from Step 01 onto this page.
-- Reserve the canvas: top row <code>Components</code> then <code>Homepage</code>; inner pages in a grid below, one row per group, each page Section wide enough for Desktop and Mobile; required pages in the last rows. At least 200px between Sections, never overlapping. Save every position in <code>project</code>.</p>
+<p>Then:</p>
+<ul>
+<li>Create <code>Mockups &lt;YYYY-MM-DD&gt;</code> using today's date from a clock tool (never guessed). On a rerun, keep working on the existing page.</li>
+<li>Duplicate the homepage into a <code>Homepage</code> Section with room on its right for <code>Homepage • Mobile</code>. Never edit the original.</li>
+<li>Move the <code>Typography</code> Section from Step 01 onto this page.</li>
+<li>Reserve the canvas: top row <code>Components</code> then <code>Homepage</code>; inner pages in a grid below, one row per group, each page Section wide enough for Desktop and Mobile; required pages in the last rows. At least 200px between Sections, never overlapping. Save every position in <code>project</code>.</li>
+</ul>
 <h2 id="c-tally-modules">C. Tally modules</h2>
 <p>Walk every page spec, required pages included, and list repeating section types (hero, feature row, card grid, process steps, statement band, comparison, team, FAQ, CTA band, text block, data table, blog card / feed / post, legal body, 404, and so on) with the most children any page needs.</p>
 <h2 id="d-build-the-components-desktop">D. Build the components (Desktop)</h2>

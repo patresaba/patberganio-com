@@ -35,25 +35,37 @@
 </ul>
 <h2 id="check">Check</h2>
 <p>Walk every node in scope and count each kind of drift. Keep up to five example node IDs per kind.</p>
-<p><strong>Color</strong>
-- Fills and strokes with a raw color where a matching variable or style exists.
-- Raw colors with no close match at all (a possible system gap, not only drift).</p>
-<p><strong>Type</strong>
-- Text layers with no text style.
-- Text on a style but with a local override (size, weight, line height, letter spacing).
-- Fonts outside the system's families.</p>
-<p><strong>Spacing and shape</strong>
-- Gaps, paddings and radii not bound to variables, and values that are off the spacing scale.
-- Empty frames used as spacers (see <a class="ref" href="/skills/figma-craft/"><code>figma-craft</code></a>).</p>
-<p><strong>Effects</strong>
-- Shadows and blurs not from an effect style.</p>
-<p><strong>Components</strong>
-- Detached instances (frames that match a component's name or structure but are no longer instances).
-- Instances with heavy local overrides that should be a variant or a property.
-- Local components that duplicate a library component.</p>
-<p><strong>Tokens and styles</strong>
-- Duplicate or near-duplicate variables and styles (same value, different name).
-- Variables with all scopes on, where they show up in every picker.</p>
+<p><strong>Color</strong></p>
+<ul>
+<li>Fills and strokes with a raw color where a matching variable or style exists.</li>
+<li>Raw colors with no close match at all (a possible system gap, not only drift).</li>
+</ul>
+<p><strong>Type</strong></p>
+<ul>
+<li>Text layers with no text style.</li>
+<li>Text on a style but with a local override (size, weight, line height, letter spacing).</li>
+<li>Fonts outside the system's families.</li>
+</ul>
+<p><strong>Spacing and shape</strong></p>
+<ul>
+<li>Gaps, paddings and radii not bound to variables, and values that are off the spacing scale.</li>
+<li>Empty frames used as spacers (see <a class="ref" href="/skills/figma-craft/"><code>figma-craft</code></a>).</li>
+</ul>
+<p><strong>Effects</strong></p>
+<ul>
+<li>Shadows and blurs not from an effect style.</li>
+</ul>
+<p><strong>Components</strong></p>
+<ul>
+<li>Detached instances (frames that match a component's name or structure but are no longer instances).</li>
+<li>Instances with heavy local overrides that should be a variant or a property.</li>
+<li>Local components that duplicate a library component.</li>
+</ul>
+<p><strong>Tokens and styles</strong></p>
+<ul>
+<li>Duplicate or near-duplicate variables and styles (same value, different name).</li>
+<li>Variables with all scopes on, where they show up in every picker.</li>
+</ul>
 <h2 id="score-optional">Score (optional)</h2>
 <p>Coverage gives a quick read: the share of fills bound to variables, the share of text on styles, and the share of repeated UI that is instances. Report each as a percentage.</p>
 <h2 id="report">Report</h2>

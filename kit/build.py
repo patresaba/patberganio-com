@@ -93,7 +93,20 @@ def summary(desc):
 def esc(s): return html.escape(s, quote=True)
 
 
+def fix_lists(text):
+    """Python-Markdown needs a blank line before a list; GitHub does not. Add one outside code fences."""
+    item = re.compile(r"\s*(?:[-*+] |\d+\. )")
+    out, fence = [], False
+    for line in text.split("\n"):
+        if line.lstrip().startswith("```"): fence = not fence
+        if not fence and item.match(line) and out and out[-1].strip() and not item.match(out[-1]) and not out[-1].lstrip().startswith(("|", "```")) and not out[-1].startswith((" ", "\t")):
+            out.append("")
+        out.append(line)
+    return "\n".join(out)
+
+
 def md(text):
+    text = fix_lists(text)
     m = markdown.Markdown(extensions=["fenced_code", "tables", "toc", "sane_lists"], extension_configs={"toc": {"toc_depth": "2-2"}})
     out = m.convert(text)
     toc = [(t["id"], t["name"]) for t in m.toc_tokens] if m.toc_tokens else []

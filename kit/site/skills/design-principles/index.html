@@ -21,9 +21,11 @@
 </dl>
 <div class="use"><div class="cmd"><code>cp -r handoff-kit/skills/design-principles .claude/skills/</code><button type="button" data-copy="cp -r handoff-kit/skills/design-principles .claude/skills/">Copy</button></div><div class="files"><span>Files</span><a href="/raw/design-principles/SKILL.md">SKILL.md</a></div></div>
 <div class="body"><p>The foundation of the Handoff Kit. Every skill in the kit follows these. When a skill's own steps and these principles disagree, these win, and the conflict gets reported.</p>
-<p>Two ways to use it:
-- <strong>As a foundation:</strong> other skills read it first. It changes nothing on its own.
-- <strong>As a review:</strong> point it at a Figma page, a plan or a decision and it reports where each principle holds, is at risk or is broken.</p>
+<p>Two ways to use it:</p>
+<ul>
+<li><strong>As a foundation:</strong> other skills read it first. It changes nothing on its own.</li>
+<li><strong>As a review:</strong> point it at a Figma page, a plan or a decision and it reports where each principle holds, is at risk or is broken.</li>
+</ul>
 <h2 id="the-principles">The principles</h2>
 <ol>
 <li><strong>Context first.</strong> Understand who it is for, what problem it solves and what already exists before drawing anything. Run <a class="ref" href="/skills/context-scan/"><code>context-scan</code></a> on a file you have not worked in. A good answer to the wrong problem is still wrong.</li>
@@ -38,11 +40,13 @@
 <li><strong>Leave it ready to hand off.</strong> Clear names, every state, no stray or hidden layers, and a short report of what changed and what is still open.</li>
 </ol>
 <h2 id="when-principles-pull-against-each-other">When principles pull against each other</h2>
-<p>In this order:
-1. Copy is sacred beats layout convenience. Change the layout to fit the copy, never the copy to fit the layout.
-2. People make the calls beats speed. Stop at a gate even when the answer looks obvious.
-3. Build from the system beats a closer visual match. A near match built from tokens is better than an exact match built by hand; list the gap.
-4. Simplify beats completeness for its own sake. Fewer, clearer parts win over more parts.</p>
+<p>In this order:</p>
+<ol>
+<li>Copy is sacred beats layout convenience. Change the layout to fit the copy, never the copy to fit the layout.</li>
+<li>People make the calls beats speed. Stop at a gate even when the answer looks obvious.</li>
+<li>Build from the system beats a closer visual match. A near match built from tokens is better than an exact match built by hand; list the gap.</li>
+<li>Simplify beats completeness for its own sake. Fewer, clearer parts win over more parts.</li>
+</ol>
 <h2 id="as-a-review">As a review</h2>
 <h3 id="inputs">Inputs</h3>
 <ul>
@@ -50,12 +54,14 @@
 <li>Optional: the copy doc, the design system file, the ticket.</li>
 </ul>
 <h3 id="check">Check</h3>
-<p>For each principle, look for evidence in the work itself:
-- Copy: compare visible text to the source (use <a class="ref" href="/skills/copy-audit/"><code>copy-audit</code></a> for a full diff).
-- System: unbound fills, text without styles, detached instances (use <a class="ref" href="/skills/design-system-audit/"><code>design-system-audit</code></a> for a full pass).
-- Structure: spacer frames, absolute positioning inside layouts, inconsistent gaps (use <a class="ref" href="/skills/spacing-pass/"><code>spacing-pass</code></a>).
-- Accessibility: contrast, target sizes, missing states.
-- Gates: decisions made without a named person, work written back without approval.</p>
+<p>For each principle, look for evidence in the work itself:</p>
+<ul>
+<li>Copy: compare visible text to the source (use <a class="ref" href="/skills/copy-audit/"><code>copy-audit</code></a> for a full diff).</li>
+<li>System: unbound fills, text without styles, detached instances (use <a class="ref" href="/skills/design-system-audit/"><code>design-system-audit</code></a> for a full pass).</li>
+<li>Structure: spacer frames, absolute positioning inside layouts, inconsistent gaps (use <a class="ref" href="/skills/spacing-pass/"><code>spacing-pass</code></a>).</li>
+<li>Accessibility: contrast, target sizes, missing states.</li>
+<li>Gates: decisions made without a named person, work written back without approval.</li>
+</ul>
 <h3 id="report">Report</h3>
 <pre><code># Principles review: &lt;what was reviewed&gt;, &lt;YYYY-MM-DD&gt;
 

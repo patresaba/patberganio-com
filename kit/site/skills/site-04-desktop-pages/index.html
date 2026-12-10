@@ -36,10 +36,12 @@
 <p>Read <code>page.getSharedPluginData('handoff_kit', 'project')</code> and <code>'components'</code> on the mockups page. Use its reserved positions and page list; update it at the end (frame IDs, status, <code>steps.desktop</code>).</p>
 <p>If <code>copy.txt</code> and the page specs are not in the working folder, rerun <a class="ref" href="/skills/site-02-copy-extract/"><code>site-02-copy-extract</code></a> from the copy doc link in <code>project</code>.</p>
 <h2 id="required-pages-always-built">Required pages (always built)</h2>
-<p>Default list (edit for your team): Terms &amp; Conditions, Privacy Policy, 404, Blog Hub (featured post, all posts, categories, a grid of cards, pagination) and Blog Post (hero image matches its card).
-- Doc has copy for it under any name: use it verbatim.
-- No copy: build it with clearly fake placeholder copy. The title is the page's standard name only; the 404 gets <code>Page Not Found</code> and one button back home. Everything else is obviously lorem ipsum. Every placeholder text layer is named with a <code>[Placeholder]</code> suffix. Nav, footer and CTA keep their real copy.
-- Record each placeholder page in <code>missing_copy.json</code> (page, and full page or which parts).</p>
+<p>Default list (edit for your team): Terms &amp; Conditions, Privacy Policy, 404, Blog Hub (featured post, all posts, categories, a grid of cards, pagination) and Blog Post (hero image matches its card).</p>
+<ul>
+<li>Doc has copy for it under any name: use it verbatim.</li>
+<li>No copy: build it with clearly fake placeholder copy. The title is the page's standard name only; the 404 gets <code>Page Not Found</code> and one button back home. Everything else is obviously lorem ipsum. Every placeholder text layer is named with a <code>[Placeholder]</code> suffix. Nav, footer and CTA keep their real copy.</li>
+<li>Record each placeholder page in <code>missing_copy.json</code> (page, and full page or which parts).</li>
+</ul>
 <h2 id="build">Build</h2>
 <ul>
 <li>One Section per page, named after the page, at its reserved position. Inside: <code>&lt;Page&gt; • Desktop</code> (1440) on the left, room on the right for <code>&lt;Page&gt; • Mobile</code>.</li>
@@ -50,11 +52,13 @@
 <li>A page that needs a module the set lacks: add a new <code>Inner / &lt;Module&gt;</code> set rather than reshaping an existing one, and record it in <code>components</code>. If an existing component must change, MOVE nodes rather than recreate them, then rerun the copy audit on every page that uses it.</li>
 </ul>
 <h2 id="batch-mode-only-when-asked">Batch mode (only when asked)</h2>
-<p>When the designer says "batch it" or "do it in N batches":
-- Split pages by group, keeping groups together; default 4 batches; required pages always last. Show the plan before starting and save it in <code>project</code>.
-- Build one batch, verify it, report, and STOP. Continue only when the designer says "next batch".
-- Feedback goes to the components first, then page overrides, before the next batch.
-- Later batches continue on the same mockups page, even on a later date.</p>
+<p>When the designer says "batch it" or "do it in N batches":</p>
+<ul>
+<li>Split pages by group, keeping groups together; default 4 batches; required pages always last. Show the plan before starting and save it in <code>project</code>.</li>
+<li>Build one batch, verify it, report, and STOP. Continue only when the designer says "next batch".</li>
+<li>Feedback goes to the components first, then page overrides, before the next batch.</li>
+<li>Later batches continue on the same mockups page, even on a later date.</li>
+</ul>
 <h2 id="gotchas">Gotchas</h2>
 <ul>
 <li>Set <code>figma.skipInvisibleInstanceChildren = false</code> before searching instances, or hidden children are missed.</li>

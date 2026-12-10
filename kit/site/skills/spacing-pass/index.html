@@ -63,21 +63,25 @@
 </tr>
 </tbody>
 </table>
-<p>Rules of thumb:
-- The space around a group is larger than the space inside it.
-- Adjacent levels differ by at least one clear step (for example 16 inside, 32 between), not by 2 or 4 pixels.
-- Padding inside a container is at least as large as the gaps between its children.
-- Mobile steps down one level at the section level, not everywhere.</p>
+<p>Rules of thumb:</p>
+<ul>
+<li>The space around a group is larger than the space inside it.</li>
+<li>Adjacent levels differ by at least one clear step (for example 16 inside, 32 between), not by 2 or 4 pixels.</li>
+<li>Padding inside a container is at least as large as the gaps between its children.</li>
+<li>Mobile steps down one level at the section level, not everywhere.</li>
+</ul>
 <h2 id="inputs">Inputs</h2>
 <ul>
 <li>The frame or page (a Figma link with a node ID).</li>
 <li>The file's spacing variables. Find them first: number variables named like <code>spacing/8</code> or <code>space/16</code>, in 4 or 8px steps. Run <a class="ref" href="/skills/context-scan/"><code>context-scan</code></a> if unsure.</li>
 </ul>
 <h2 id="audit">Audit</h2>
-<p>For each auto-layout container in scope:
-1. Record its gap and paddings, and whether each is bound to a variable.
-2. Place it on a level (element, group, between groups, section).
-3. Flag: values off the scale; unbound values; inside gaps that are equal to or larger than outside gaps; spacer frames; children placed absolutely inside a layout; inconsistent gaps between siblings of the same kind.</p>
+<p>For each auto-layout container in scope:</p>
+<ol>
+<li>Record its gap and paddings, and whether each is bound to a variable.</li>
+<li>Place it on a level (element, group, between groups, section).</li>
+<li>Flag: values off the scale; unbound values; inside gaps that are equal to or larger than outside gaps; spacer frames; children placed absolutely inside a layout; inconsistent gaps between siblings of the same kind.</li>
+</ol>
 <h2 id="apply-only-when-asked">Apply (only when asked)</h2>
 <ul>
 <li>Back up the frame with a dated name first.</li>

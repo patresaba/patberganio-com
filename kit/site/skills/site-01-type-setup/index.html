@@ -40,16 +40,20 @@
 <li>Screenshot the homepage (the before image).</li>
 </ol>
 <h2 id="b-create-the-styles">B. Create the styles</h2>
-<p>Create exactly these names; later steps look them up by name.
-- Desktop: <code>Desktop/H1</code>, <code>Desktop/H2</code>, <code>Desktop/H3</code>, <code>Desktop/H4</code>, <code>Desktop/Eyebrow</code>.
-- Mobile: <code>Mobile/H1</code>, <code>Mobile/H2</code>, <code>Mobile/H3</code>, <code>Mobile/H4</code>, <code>Mobile/Eyebrow</code>.
-- Body, shared by both: <code>Body/Large</code>, <code>Body/Regular</code>, <code>Body/Small</code>, <code>Body/Label</code>, <code>Body/Button</code>, <code>Body/Caption</code>.</p>
-<p>Values:
-- Desktop and Body come from the homepage clusters: largest hero heading to H1, section headings to H2, card and feature titles to H3, small titles to H4, small uppercase labels to Eyebrow, then the body sizes. Keep the homepage's own sizes, weights, line heights and letter spacing; do not invent a new scale.
-- When the homepage uses more sizes than the slots hold, merge only clusters within 2px of each other. Anything further apart takes a free slot or stays unstyled and is flagged.
-- Mobile headers scale down from Desktop (whole pixels, adjusted to the brand): H1 about 55 to 60%, H2 about 65%, H3 about 75%, H4 about 85%, Eyebrow same or 1px smaller. Keep the line height proportion. Body styles are not scaled.
-- Bind font family to a font variable when the file has one (or create <code>Font/Heading</code> and <code>Font/Body</code> string variables).
-- Each style's description says what it is for (for example <code>Section headings</code>) and its live values.</p>
+<p>Create exactly these names; later steps look them up by name.</p>
+<ul>
+<li>Desktop: <code>Desktop/H1</code>, <code>Desktop/H2</code>, <code>Desktop/H3</code>, <code>Desktop/H4</code>, <code>Desktop/Eyebrow</code>.</li>
+<li>Mobile: <code>Mobile/H1</code>, <code>Mobile/H2</code>, <code>Mobile/H3</code>, <code>Mobile/H4</code>, <code>Mobile/Eyebrow</code>.</li>
+<li>Body, shared by both: <code>Body/Large</code>, <code>Body/Regular</code>, <code>Body/Small</code>, <code>Body/Label</code>, <code>Body/Button</code>, <code>Body/Caption</code>.</li>
+</ul>
+<p>Values:</p>
+<ul>
+<li>Desktop and Body come from the homepage clusters: largest hero heading to H1, section headings to H2, card and feature titles to H3, small titles to H4, small uppercase labels to Eyebrow, then the body sizes. Keep the homepage's own sizes, weights, line heights and letter spacing; do not invent a new scale.</li>
+<li>When the homepage uses more sizes than the slots hold, merge only clusters within 2px of each other. Anything further apart takes a free slot or stays unstyled and is flagged.</li>
+<li>Mobile headers scale down from Desktop (whole pixels, adjusted to the brand): H1 about 55 to 60%, H2 about 65%, H3 about 75%, H4 about 85%, Eyebrow same or 1px smaller. Keep the line height proportion. Body styles are not scaled.</li>
+<li>Bind font family to a font variable when the file has one (or create <code>Font/Heading</code> and <code>Font/Body</code> string variables).</li>
+<li>Each style's description says what it is for (for example <code>Section headings</code>) and its live values.</li>
+</ul>
 <h2 id="c-apply">C. Apply</h2>
 <ul>
 <li>Before changing anything, clone the homepage as a backup named <code>&lt;homepage name&gt; (backup before type YYYY-MM-DD)</code>.</li>

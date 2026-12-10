@@ -35,16 +35,18 @@
 <li>Which frames map to which doc pages, if the names do not make it obvious.</li>
 </ul>
 <h2 id="a-desktop-against-the-doc">A. Desktop against the doc</h2>
-<p>For each Desktop frame:
-1. Collect visible text in reading order (top to bottom, left to right within a row). Set <code>figma.skipInvisibleInstanceChildren = false</code> first, then skip hidden layers. Skip the global nav and footer unless asked.
-2. Normalize whitespace only.
-3. Diff against that page's lines in the spec.
-4. Sort each difference into:
+<p>For each Desktop frame:</p>
+<ol>
+<li>Collect visible text in reading order (top to bottom, left to right within a row). Set <code>figma.skipInvisibleInstanceChildren = false</code> first, then skip hidden layers. Skip the global nav and footer unless asked.</li>
+<li>Normalize whitespace only.</li>
+<li>Diff against that page's lines in the spec.</li>
+<li>Sort each difference into:
    - <strong>Missing:</strong> in the doc, not in the design.
    - <strong>Extra:</strong> in the design, not in the doc (invented headings, labels, stats, eyebrows, captions or leftover placeholder text).
    - <strong>Changed:</strong> present but different. Show doc and design side by side and mark the exact change (casing, punctuation, a word).
-   - <strong>Order:</strong> present but out of doc order.
-5. Buttons: every button label equals a bracketed doc line, and every bracketed line has a button.</p>
+   - <strong>Order:</strong> present but out of doc order.</li>
+<li>Buttons: every button label equals a bracketed doc line, and every bracketed line has a button.</li>
+</ol>
 <h2 id="b-mobile-against-desktop">B. Mobile against Desktop</h2>
 <p>For each Mobile frame with a Desktop twin, the ordered list of visible texts must match the Desktop list exactly. Any difference is reported as a parity issue.</p>
 <h2 id="c-placeholders">C. Placeholders</h2>

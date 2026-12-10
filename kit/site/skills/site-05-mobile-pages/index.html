@@ -33,27 +33,33 @@
 <h2 id="project-state">Project state</h2>
 <p>Read <code>page.getSharedPluginData('handoff_kit', 'project')</code> and <code>'components'</code>. If Step 04 used batches, do the batches already built on Desktop. Update frame IDs and <code>steps.mobile</code> at the end.</p>
 <h2 id="a-mobile-variants-once-per-component-set">A. Mobile variants (once per component set)</h2>
-<p>For each <code>Global / ...</code> and <code>Inner / ...</code> set with no <code>Breakpoint=Mobile</code> variant:
-- Clone the Desktop variant into the same set, rename it <code>Breakpoint=Mobile</code>, width 390, height hug.
-- Keep every layer name identical to Desktop (step C maps overrides by layer path).
-- Swap <code>Desktop/H1..H4/Eyebrow</code> text styles for the matching <code>Mobile/</code> style; <code>Body/</code> stays.
-- Padding 64 / 20 unless the homepage says otherwise. Rows of cards, columns and image + text pairs switch to vertical auto-layout; image first unless the copy reads better text first.
-- Images go full width at a sensible ratio (about 4:3 or 1:1); never tall stretched strips.
-- Tables become stacked panels or cards in the Desktop's visual language.
-- Buttons full width when the homepage pattern suits it; tap targets at least 44px high.
-- <code>Global / Nav</code> Mobile: logo plus menu icon (and a call icon if the homepage has a phone CTA). <code>Global / Footer</code> Mobile: stacked columns. <code>Global / CTA</code> and <code>Global / Contact</code> Mobile as well.</p>
+<p>For each <code>Global / ...</code> and <code>Inner / ...</code> set with no <code>Breakpoint=Mobile</code> variant:</p>
+<ul>
+<li>Clone the Desktop variant into the same set, rename it <code>Breakpoint=Mobile</code>, width 390, height hug.</li>
+<li>Keep every layer name identical to Desktop (step C maps overrides by layer path).</li>
+<li>Swap <code>Desktop/H1..H4/Eyebrow</code> text styles for the matching <code>Mobile/</code> style; <code>Body/</code> stays.</li>
+<li>Padding 64 / 20 unless the homepage says otherwise. Rows of cards, columns and image + text pairs switch to vertical auto-layout; image first unless the copy reads better text first.</li>
+<li>Images go full width at a sensible ratio (about 4:3 or 1:1); never tall stretched strips.</li>
+<li>Tables become stacked panels or cards in the Desktop's visual language.</li>
+<li>Buttons full width when the homepage pattern suits it; tap targets at least 44px high.</li>
+<li><code>Global / Nav</code> Mobile: logo plus menu icon (and a call icon if the homepage has a phone CTA). <code>Global / Footer</code> Mobile: stacked columns. <code>Global / CTA</code> and <code>Global / Contact</code> Mobile as well.</li>
+</ul>
 <h2 id="b-homepage-mobile">B. Homepage Mobile</h2>
-<p>The homepage duplicate is usually not built from components. Build <code>Homepage • Mobile</code> (390) to the right of the Desktop duplicate:
-- Section by section in Desktop order. Where a section matches a component, use its Mobile variant; otherwise rebuild that section for mobile with auto-layout.
-- Copy: take characters from the Desktop homepage text nodes, verbatim, including hidden-text decisions and button labels.
-- Images: reuse the Desktop image hashes, cropped for mobile (scaleMode FILL), never stretched.
-- Nav, CTA and footer use the Mobile globals.</p>
+<p>The homepage duplicate is usually not built from components. Build <code>Homepage • Mobile</code> (390) to the right of the Desktop duplicate:</p>
+<ul>
+<li>Section by section in Desktop order. Where a section matches a component, use its Mobile variant; otherwise rebuild that section for mobile with auto-layout.</li>
+<li>Copy: take characters from the Desktop homepage text nodes, verbatim, including hidden-text decisions and button labels.</li>
+<li>Images: reuse the Desktop image hashes, cropped for mobile (scaleMode FILL), never stretched.</li>
+<li>Nav, CTA and footer use the Mobile globals.</li>
+</ul>
 <h2 id="c-inner-pages-mobile">C. Inner pages Mobile</h2>
-<p>For each page with a Desktop frame and no Mobile frame:
-- Create <code>&lt;Page&gt; • Mobile</code> (390) to the right of <code>&lt;Page&gt; • Desktop</code>.
-- For each instance in the Desktop frame, in order, add an instance of the same set's <code>Breakpoint=Mobile</code> variant.
-- Copy overrides by layer path from Desktop to Mobile: text characters, child visibility, button labels, image fills (same hash), and range fills. Load fonts first.
-- Placeholder layers keep their <code>[Placeholder]</code> suffix.</p>
+<p>For each page with a Desktop frame and no Mobile frame:</p>
+<ul>
+<li>Create <code>&lt;Page&gt; • Mobile</code> (390) to the right of <code>&lt;Page&gt; • Desktop</code>.</li>
+<li>For each instance in the Desktop frame, in order, add an instance of the same set's <code>Breakpoint=Mobile</code> variant.</li>
+<li>Copy overrides by layer path from Desktop to Mobile: text characters, child visibility, button labels, image fills (same hash), and range fills. Load fonts first.</li>
+<li>Placeholder layers keep their <code>[Placeholder]</code> suffix.</li>
+</ul>
 <h2 id="gotchas">Gotchas</h2>
 <ul>
 <li>Set <code>figma.skipInvisibleInstanceChildren = false</code> before walking instances.</li>
