@@ -1,1 +1,1 @@
-{"redirects":[{"source":"/kit/:path*","destination":"https://kit.patberganio.com/:path*","permanent":false}]}
+{"redirects":[{"source":"/kit/:path*","destination":"https://kit.patberganio.com/:path*","permanent":false},{"source":"/handoff-kit.zip","destination":"https://kit.patberganio.com/handoff-kit.zip","permanent":false}]}
