@@ -160,6 +160,30 @@ p{margin:0}
 .flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px;counter-reset:s}
 .flow .st{min-height:118px;font-size:15px;padding:14px;gap:8px}
 .flow .st small{font-size:13px}
+.stats{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;display:grid;gap:4px;min-width:120px}
+.stat b{font-size:clamp(28px,3.4vw,40px);line-height:1;letter-spacing:-.02em;color:var(--c,var(--ink))}
+.stat span{font-size:13px;color:var(--mute)}
+.stats .ar{color:var(--mute);font-size:18px}
+.k-miss{--c:#B42318}.k-extra{--c:#5B3FD1}.k-chg{--c:#175CD3}.k-pass{--c:#1E7F4F}.k-part{--c:#8A6D00}.k-ink{--c:var(--ink)}
+.tog{margin-top:26px}
+.tog-bar{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.tog-bar button{border:0;background:none;font:inherit;font-size:14px;font-weight:500;padding:8px 16px;border-radius:999px;color:var(--mute);cursor:pointer;min-height:40px;transition:background .25s,color .25s}
+.tog-bar button[aria-pressed="true"]{background:var(--ink);color:var(--inv)}
+.tog-bar button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.tog-i{position:relative;margin-top:14px;border-radius:14px;overflow:hidden;border:1px solid var(--line);aspect-ratio:1440/1100;background:#fff}
+.tog-i img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+.tog.aft .b{opacity:0}
+@media (prefers-reduced-motion:reduce){.tog-i img{transition:none}}
+.cmp-cap{margin-top:10px;font-size:14px;color:var(--mute)}
+.phones{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:18px;margin-top:26px;padding:clamp(18px,3vw,32px);border-radius:14px;background:var(--mist)}
+.phones figure{margin:0;display:grid;gap:12px;justify-items:center;text-align:center;align-content:start}
+.phones img{width:100%;max-width:240px;height:auto;filter:drop-shadow(0 16px 22px rgb(0 0 0 / .12))}
+.phones .dim img{opacity:.5}
+.phones figcaption{font-size:14px;color:var(--mute)}
+.phones figcaption b{display:block;color:var(--ink);font-weight:600;font-size:15px}
+.phones .pk{display:inline-block;margin-top:6px;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:#E3F4EA;color:#1E7F4F}
+@media (max-width:700px){.phones{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:58%;overflow-x:auto;scroll-snap-type:x mandatory}.phones figure{scroll-snap-align:start}.stat{min-width:0;flex:1 1 40%}.stats .ar{display:none}}
 .kit-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .kit-note{margin-top:14px;font-size:14px;color:var(--mute);max-width:62ch}
 .tts{display:grid;grid-template-columns:30% 14% 1fr;align-items:center;padding:6%}
@@ -1537,10 +1561,12 @@ two:[["What I built",["Claude-to-Figma MCP pipeline","A prompt repository for th
 {k:"Background",h:"Every page starts from the same inputs",p:["Page design starts only once the SEO sheet and the content sheet (copy and page flow) are ready. From an approved homepage and a copy doc, every site needs the same run of work: text styles, components, every page on desktop and mobile, navigation states, image slots, photos and handoff. That repeatability makes it a good fit for a pipeline."]},
 {k:"How it works",h:"Decided inputs in, reviewed pages out",p:["Claude builds directly in Figma through MCP, inside guardrails, and a designer reviews every pass. Anything the review catches goes back as a clearer instruction, so each pass needs less correction than the last."],fig:"loop"},
 {k:"Development",h:"Eight steps, from approved homepage to handoff",flow:[["Type","Desktop, mobile and body text styles set up and applied"],["Components","Copy doc extracted; nav, footer, CTA, contact slide-out and every module built"],["Desktop","Every inner page at 1440, copy word for word"],["Mobile","390 variants for every component and page"],["Navigation","Every dropdown and mobile menu state"],["Assets","Every image slot documented per page"],["Images","Licensed photos placed in every slot"],["Handoff","Web assets, slides, full QA and a final report"]]},
-{k:"Review gate",h:"Five planted mistakes, caught and fixed",p:["Here is the review step in action, run on Northpine Bookkeeping, a made-up brand I built for this demo. I planted five copy mistakes on its Services page, the kind that slip into real builds: a heading recased, an invented stat, a wrong button label, a trimmed sentence and a missing one.","The copy audit compares every visible line on the page with the copy doc. Nothing is judged by eye, and the fix always goes into the design, never into the copy."],
-cards:[["Missing","A doc line that never made it onto the page. Added back, word for word."],["Extra","Text the doc never says, like an invented stat. Removed."],["Changed","A line that drifted: new casing, a trimmed sentence, a different button label. Replaced with the doc line."]],
-grid2:[["img/kit/site-before.webp","Before: five copy mistakes planted on the page"],["img/kit/site-after.webp","After the audit: every line matches the copy doc"]]},
-{k:"Reports",h:"What the reviewer sees",p:["Both reports are real output from that run. The copy audit found all five mistakes, then passed with 12 of 12 lines after the fixes. The handoff check then went through the page item by item, with evidence from the file, and flagged the two things still left to do: a contact pattern and a Mobile version."],
+{k:"Review gate",h:"Five planted mistakes, caught and fixed",p:["Here is the review step running on Northpine Bookkeeping, a made-up brand I built for this demo. I planted five copy mistakes on its Services page, the kind that slip into real builds. The copy audit checks every visible line against the copy doc, and the fix always goes into the design, never into the copy."],
+stats:[["5","mistakes planted","miss"],["5","caught by the audit","chg"],["5","fixed in the design","extra"],["12/12","lines match the doc","pass"]],
+cmp:[["img/kit/site-before-annotated.webp","The Services page before the audit, with the five mistakes marked"],["img/kit/site-after-crop.webp","The Services page after the audit fixes"],"Switch between the page with the five findings marked and the same page after the fixes.","Before · 5 findings","After · 0 findings"],
+cards:[["Missing","A doc line that never made it onto the page. Added back, word for word."],["Extra","Text the doc never says, like an invented stat. Removed."],["Changed","A line that drifted: new casing, a trimmed sentence, a different button label. Replaced with the doc line."]]},
+{k:"Reports",h:"What the reviewer sees",p:["Both reports are real output from that run. The handoff check went through the fixed page item by item, with evidence from the file, and flagged the two things still left to do."],
+stats:[["7","pass","pass"],["0","partial","part"],["1","issue: no contact pattern","chg"],["1","missing: no Mobile version","miss"]],
 grid2:[["img/kit/copy-audit.webp","Copy audit: five findings, then a clean re-run"],["img/kit/handoff-check.webp","Handoff check: 7 pass, 1 issue, 1 missing, each with evidence"]]},
 {k:"Open source",h:"Now open source: the Handoff Kit",p:["I rebuilt this workflow as an open, unbranded kit any team can drop into an AI agent that works in Figma. Same rules as the original: copy used word for word, components and variables first, auto-layout instead of spacer frames, and a person approving every decision.","The kit has 17 skills. The site pipeline below is the open version of this case study, now in ten steps, each one usable on its own. The other half, ticket to spec, comes from my <a href=\"#enterprise-ai-workflow\">enterprise workflow</a>."],
 flow:[["01 Type","Desktop, mobile and body text styles from the homepage"],["02 Copy","The copy doc split into page specs, missing copy listed"],["03 Components","Desktop component sets for every module"],["04 Desktop","Every page at 1440, copy audited against the doc"],["05 Mobile","390 frames that match Desktop text exactly"],["06 Navigation","Every dropdown and mobile menu state"],["07 Assets","Every image slot documented per page"],["08 Images","Photos from the source you choose, with a price cap"],["09 Web assets","Cover, share images and favicons"],["10 Handoff","A pass, partial, issue or missing checklist report"]]},
@@ -1559,8 +1585,11 @@ s:[
 two:[["What Claude does",["Reads the ticket and frames the problem, constraints and current state","Builds 2 to 4 concepts and prototypes from the existing design system","Adds every state: empty, loading, error and edge cases","Drafts the spec and attaches it to the ticket after approval"]],["What stays human",["Product and clinical stakeholders choose the direction","A designer approves the polished work","Nothing is written back to Jira without approval","No invented components, users or data"]]]},
 {k:"How it works",h:"From ticket to ready for dev",flow:[["Inputs","A Jira ticket with a user story, plus the existing Figma design system"],["Frame","Claude reads the ticket through Atlassian MCP: problem, constraints, current state"],["Explore","2 to 4 concepts and clickable prototypes, built in Figma"],["Stakeholder pick","Product and clinical review choose one concept"],["Polish","Every state designed: empty, loading, error, edge cases"],["Designer QA","I review and approve the finished flow"],["Handoff check","Spec on the ticket, designs attached, flows carry specs"],["Ready for dev","A buildable spec with story, scope, states and acceptance criteria"]]},
 {k:"Guardrails",h:"The rules it runs inside",cards:[["Existing design system first","Concepts and final screens use the components, styles and variables the product already has. Gaps get flagged, not improvised."],["Humans make the calls","Approval is required before any Jira write and before any final design decision."],["Developer-ready, every time","Every spec carries the states, edge cases and acceptance criteria engineers need to build without a meeting."]]},
-{k:"The gates",h:"Two people-only decisions, shown on a demo ticket",p:["My real tickets are confidential, so this runs the same method on a demo ticket for Northpine, a made-up bookkeeping brand: clients sending receipts from their phone.","Claude framed the ticket and built three different concepts from the design system. The stakeholder picked one. Only then did the work move on to every state and a spec, which waits for approval before anything is written back to the ticket."],
-figs:[["img/kit/spec-concepts.webp","Gate one: three concepts, each with its tradeoff, and a stakeholder pick"],["img/kit/spec-states.webp","Between the gates: every state of the picked concept, from empty to error"],["img/kit/spec-doc.webp","Gate two: the spec waits for approval before it goes back to the ticket"]]},
+{k:"The gates",h:"Two people-only decisions, shown on a demo ticket",p:["My real tickets are confidential, so this runs the same method on a demo ticket for Northpine, a made-up bookkeeping brand: clients sending receipts from their phone. Claude framed it and built three different concepts from the design system. The stakeholder picked one, and only then did the work move on to every state and a spec."],
+stats:[["3","concepts explored","ink"],["1","picked by a stakeholder","pass"],["5","states designed","chg"],["1","spec awaiting approval","part"]],
+phones:[["img/kit/concept-a.webp","A: Snap from the transaction","",1],["img/kit/concept-b.webp","B: Receipt inbox","Stakeholder pick"],["img/kit/concept-c.webp","C: Bulk upload","",1]],
+phones2:[["img/kit/state-default.webp","Default"],["img/kit/state-empty.webp","Empty"],["img/kit/state-loading.webp","Loading"],["img/kit/state-error.webp","Error"],["img/kit/state-success.webp","Success"]],
+figs:[["img/kit/spec-doc.webp","Gate two: the spec waits for approval before anything goes back to the ticket"]]},
 {k:"Open source",h:"Now part of the Handoff Kit",p:["This is the ticket to spec half of my open source Handoff Kit. Point it at a ticket in Jira, Linear or ClickUp and your own design system, and it runs the same steps I use: frame the problem, explore concepts, design every state, then write the spec."],
 flow:[["Run all","ticket-to-spec runs every step with two human gates"],["01 Frame","Who, problem, outcome, constraints, assumptions"],["02 Concepts","2 to 4 different concepts and a person's pick"],["03 States","Every state, checked against usability and accessibility basics"],["04 Write spec","Acceptance criteria, written back only after approval"],["Copy audit","Checks Figma against the copy doc, line by line"]],
 btns:[["Download the Handoff Kit (.zip) ↓","handoff-kit.zip",1],["See the agency site workflow →","#agency-ai-workflow"]]},
@@ -1698,9 +1727,15 @@ const esc=t=>t;
 const fg=a=>`<figure class="shot t-mist"><img src="${a[0]}"${rs(a[0])} alt="${a[1]}" loading="lazy" decoding="async"><figcaption>${a[1]}</figcaption></figure>`;
 const figs=l=>`<div class="figs">${l.map(fg).join("")}</div>`;
 const notes=l=>`<div class="notes">${l.map(n=>`<div class="sn ${n[0]}"><b>${n[0]=="p"?"+ Works":"− Fix"}</b>${n[1]}</div>`).join("")}</div>`;
+window.togCmp=(b,v)=>{const w=b.closest(".tog");w.classList.toggle("aft",!!v);w.querySelectorAll(".tog-bar button").forEach((x,i)=>x.setAttribute("aria-pressed",String(i===v)))};
 const blist=l=>`<div class="blist">${l.map(t=>`<div class="bi">${t}</div>`).join("")}</div>`;
 const sec=(x,i)=>{let h=`<section class="cs" id="s${i}"><div class="wrap"><p class="k">${x.k}</p><h2>${x.h}</h2>`;
 if(x.p)h+=`<div class="body">${x.p.map(t=>`<p>${t}</p>`).join("")}</div>`;
+if(x.stats)h+=`<div class="stats">${x.stats.map((s,j)=>`${j?'<span class="ar" aria-hidden="true">→</span>':""}<div class="stat k-${s[2]}"><b>${s[0]}</b><span>${s[1]}</span></div>`).join("")}</div>`;
+if(x.cmp)h+=`<div class="tog"><div class="tog-bar" role="group" aria-label="Compare before and after"><button type="button" aria-pressed="true" onclick="togCmp(this,0)">${x.cmp[3]}</button><button type="button" aria-pressed="false" onclick="togCmp(this,1)">${x.cmp[4]}</button></div><div class="tog-i"><img class="a" src="${x.cmp[1][0]}" alt="${x.cmp[1][1]}" loading="lazy" decoding="async"><img class="b" src="${x.cmp[0][0]}" alt="${x.cmp[0][1]}" loading="lazy" decoding="async"></div><p class="cmp-cap">${x.cmp[2]}</p></div>`;
+const phones=l=>`<div class="phones" style="--n:${l.length}">${l.map(q=>`<figure${q[3]?' class="dim"':""}><img src="${q[0]}" alt="${q[1]}" loading="lazy" decoding="async"><figcaption><b>${q[1]}</b>${q[2]?`<span class="pk">${q[2]}</span>`:""}</figcaption></figure>`).join("")}</div>`;
+if(x.phones)h+=phones(x.phones);
+if(x.phones2)h+=phones(x.phones2);
 if(x.blist)h+=blist(x.blist);
 if(x.ol)h+=`<div class="olist">${x.ol.map((t,j)=>`<div class="oi"><span>${j+1}</span><p>${t}</p></div>`).join("")}</div>`;
 if(x.cards)h+=`<div class="grid3">${x.cards.map(b=>`<div class="box"><h3>${b[0]}</h3><p>${b[1]}</p></div>`).join("")}</div>`;
